@@ -1,313 +1,313 @@
 ## Counting to 100
-A6X|Counting review - up to 10
-QRF|Counting review - up to 20
-WTZ|Count on ten frames - up to 40
-SUW|Count objects to 100
-A6F|Count forward - up to 100
-MVE|Number lines - up to 100
-XUD|Count on the hundred chart
-64Q|Hundred chart
+A6X|Counting review - up to 10|/math/grade-1/counting-review-up-to-10
+QRF|Counting review - up to 20|/math/grade-1/counting-review-up-to-20
+WTZ|Count on ten frames - up to 40|/math/grade-1/count-on-ten-frames-up-to-40
+SUW|Count objects to 100|/math/grade-1/count-objects-to-100
+A6F|Count forward - up to 100|/math/grade-1/count-forward-up-to-100
+MVE|Number lines - up to 100|/math/grade-1/number-lines-up-to-100
+XUD|Count on the hundred chart|/math/grade-1/count-on-the-hundred-chart
+64Q|Hundred chart|/math/grade-1/hundred-chart
 ## Counting to 120
-EJ7|Write the number you hear - up to 120
-5YF|Count objects to 120
-VZR|Count up to find the next number - up to 120
-9PJ|Count forward - up to 120
-P58|Number lines - up to 120
-W2E|Count on a number chart - up to 120
-Y85|Writing numbers in words - convert words to digits
-YVK|Writing numbers in words - convert digits to words
+EJ7|Write the number you hear - up to 120|/math/grade-1/write-the-number-you-hear-up-to-120
+5YF|Count objects to 120|/math/grade-1/count-objects-to-120
+VZR|Count up to find the next number - up to 120|/math/grade-1/count-up-to-find-the-next-number-up-to-120
+9PJ|Count forward - up to 120|/math/grade-1/count-forward-up-to-120
+P58|Number lines - up to 120|/math/grade-1/number-lines-up-to-120
+W2E|Count on a number chart - up to 120|/math/grade-1/count-on-a-number-chart-up-to-120
+Y85|Writing numbers in words - convert words to digits|/math/grade-1/writing-numbers-in-words-convert-words-to-digits
+YVK|Writing numbers in words - convert digits to words|/math/grade-1/writing-numbers-in-words-convert-digits-to-words
 ## Skip-counting
-KWU|Skip-count by fives
-N89|Skip-count by tens
-FVW|Skip-count by tens - up to 120
-W8G|Skip-count by twos, fives, and tens
-4D6|Count objects by tens and ones - up to 120
+KWU|Skip-count by fives|/math/grade-1/skip-count-by-fives
+N89|Skip-count by tens|/math/grade-1/skip-count-by-tens
+FVW|Skip-count by tens - up to 120|/math/grade-1/skip-count-by-tens-up-to-120
+W8G|Skip-count by twos, fives, and tens|/math/grade-1/skip-count-by-twos-fives-and-tens
+4D6|Count objects by tens and ones - up to 120|/math/grade-1/count-objects-by-tens-and-ones-up-to-120
 ## Understand addition
-UWW|Addition sentences using number lines - sums up to 10
+UWW|Addition sentences using number lines - sums up to 10|/math/grade-1/addition-sentences-using-number-lines-sums-up-to-10
 ## Addition strategies up to 10
-2FF|Add in any order
-CTN|Add by counting on - sums up to 10
-MTE|Complete the addition sentence to make ten - with models
-5MN|Complete the addition sentence to make ten
+2FF|Add in any order|/math/grade-1/add-in-any-order
+CTN|Add by counting on - sums up to 10|/math/grade-1/add-by-counting-on-sums-up-to-10
+MTE|Complete the addition sentence to make ten - with models|/math/grade-1/complete-the-addition-sentence-to-make-ten-with-models
+5MN|Complete the addition sentence to make ten|/math/grade-1/complete-the-addition-sentence-to-make-ten
 ## Addition up to 10
-WUL|Addition facts - sums up to 10
-TXA|Take apart numbers in different ways - sums up to 10
-VSE|Make a number using addition - sums up to 10
-K48|Ways to make a number - addition sentences up to 10
+WUL|Addition facts - sums up to 10|/math/grade-1/addition-facts-sums-up-to-10
+TXA|Take apart numbers in different ways - sums up to 10|/math/grade-1/take-apart-numbers-in-different-ways-sums-up-to-10
+VSE|Make a number using addition - sums up to 10|/math/grade-1/make-a-number-using-addition-sums-up-to-10
+K48|Ways to make a number - addition sentences up to 10|/math/grade-1/ways-to-make-a-number-addition-sentences-up-to-10
 ## Addition word problems up to 10
-F6L|Addition word problems with pictures - sums up to 10
-6R9|Write addition sentences for word problems with pictures - sums up to 10
-VAB|Build cube trains to solve addition word problems - sums up to 10
-P6D|Addition word problems - sums up to 10
-GJU|Model and write addition sentences for word problems - sums up to 10
-ZE8|Addition sentences for word problems - sums up to 10
+F6L|Addition word problems with pictures - sums up to 10|/math/grade-1/addition-word-problems-with-pictures-sums-up-to-10
+6R9|Write addition sentences for word problems with pictures - sums up to 10|/math/grade-1/write-addition-sentences-for-word-problems-with-pictures-sums-up-to-10
+VAB|Build cube trains to solve addition word problems - sums up to 10|/math/grade-1/build-cube-trains-to-solve-addition-word-problems-sums-up-to-10
+P6D|Addition word problems - sums up to 10|/math/grade-1/addition-word-problems-sums-up-to-10
+GJU|Model and write addition sentences for word problems - sums up to 10|/math/grade-1/model-and-write-addition-sentences-for-word-problems-sums-up-to-10
+ZE8|Addition sentences for word problems - sums up to 10|/math/grade-1/addition-sentences-for-word-problems-sums-up-to-10
 ## Understand subtraction
-LRN|Subtraction sentences using number lines - up to 10
-PEQ|Subtract zero and all
+LRN|Subtraction sentences using number lines - up to 10|/math/grade-1/subtraction-sentences-using-number-lines-up-to-10
+PEQ|Subtract zero and all|/math/grade-1/subtract-zero-and-all
 ## Subtraction strategies up to 10
-FJC|Subtract by counting back - up to 10
-YU2|Subtract by counting on - up to 10
-LPQ|Relate addition and subtraction sentences - up to 10
-TBD|Use addition to subtract - up to 10
+FJC|Subtract by counting back - up to 10|/math/grade-1/subtract-by-counting-back-up-to-10
+YU2|Subtract by counting on - up to 10|/math/grade-1/subtract-by-counting-on-up-to-10
+LPQ|Relate addition and subtraction sentences - up to 10|/math/grade-1/relate-addition-and-subtraction-sentences-totals-up-to-10
+TBD|Use addition to subtract - up to 10|/math/grade-1/use-addition-to-subtract-up-to-10
 ## Subtraction up to 10
-EQK|Subtraction facts - up to 10
-RSR|Make a number using subtraction - up to 10
-BTD|Ways to make a number - subtraction sentences up to 10
-ZZD|Ways to subtract from a number - subtraction sentences up to 10
-Z8T|Add doubles with models - sums up to 10
-ZNG|Add doubles - sums up to 10
-R8A|Related addition facts - sums up to 10
-6YP|Subtract doubles - up to 10
+EQK|Subtraction facts - up to 10|/math/grade-1/subtraction-facts-up-to-10
+RSR|Make a number using subtraction - up to 10|/math/grade-1/make-a-number-using-subtraction-up-to-10
+BTD|Ways to make a number - subtraction sentences up to 10|/math/grade-1/ways-to-make-a-number-subtraction-sentences-up-to-10
+ZZD|Ways to subtract from a number - subtraction sentences up to 10|/math/grade-1/ways-to-subtract-from-a-number-subtraction-sentences-up-to-10
+Z8T|Add doubles with models - sums up to 10|/math/grade-1/add-doubles-with-models-sums-up-to-10
+ZNG|Add doubles - sums up to 10|/math/grade-1/add-doubles-sums-up-to-10
+R8A|Related addition facts - sums up to 10|/math/grade-1/related-addition-facts-sums-up-to-10
+6YP|Subtract doubles - up to 10|/math/grade-1/subtract-doubles-up-to-10
 ## Subtraction word problems up to 10
-GA9|Subtraction word problems with pictures - up to 10
-XEF|Write subtraction sentences for word problems with pictures - up to 10
-TLS|Use cube trains to solve subtraction word problems - up to 10
-7NL|Subtraction word problems - up to 10
-2ZE|Model and write subtraction sentences for word problems - up to 10
-9EX|Subtraction sentences for "take apart" word problems - up to 10
-R2J|Subtraction sentences for word problems - up to 10
+GA9|Subtraction word problems with pictures - up to 10|/math/grade-1/subtraction-word-problems-with-pictures-up-to-10
+XEF|Write subtraction sentences for word problems with pictures - up to 10|/math/grade-1/write-subtraction-sentences-for-word-problems-with-pictures-up-to-10
+TLS|Use cube trains to solve subtraction word problems - up to 10|/math/grade-1/use-cube-trains-to-solve-subtraction-word-problems-up-to-10
+7NL|Subtraction word problems - up to 10|/math/grade-1/subtraction-word-problems-up-to-10
+2ZE|Model and write subtraction sentences for word problems - up to 10|/math/grade-1/model-and-write-subtraction-sentences-for-word-problems-up-to-10
+9EX|Subtraction sentences for "take apart" word problems - up to 10|/math/grade-1/subtraction-sentences-for-take-apart-word-problems-up-to-10
+R2J|Subtraction sentences for word problems - up to 10|/math/grade-1/subtraction-sentences-for-word-problems-up-to-10
 ## Addition and subtraction up to 10
-WD2|Fact families - up to 10
-Y68|Add and subtract with 0
-V7A|Addition and subtraction facts - up to 10
-NVZ|Sort addition and subtraction facts - up to 10
+WD2|Fact families - up to 10|/math/grade-1/fact-families-up-to-10
+Y68|Add and subtract with 0|/math/grade-1/add-and-subtract-with-0
+V7A|Addition and subtraction facts - up to 10|/math/grade-1/addition-and-subtraction-facts-up-to-10
+NVZ|Sort addition and subtraction facts - up to 10|/math/grade-1/sort-addition-and-subtraction-facts-up-to-10
 ## Comparison word problems up to 10
-BS6|Comparison word problems up to 10: how many more?
-AXW|Subtraction sentences for comparison word problems up to 10: how many more?
-VR6|Comparison word problems up to 10: how many fewer?
-VFM|Subtraction sentences for comparison word problems up to 10: how many fewer?
-VWF|Comparison word problems up to 10: how many more or fewer?
-D2J|Subtraction sentences for comparison word problems up to 10: how many more or fewer?
-Q6Z|Comparison word problems up to 10: what is the larger amount?
-AZU|Comparison word problems up to 10: what is the smaller amount?
-6MR|Comparison word problems up to 10
+BS6|Comparison word problems up to 10: how many more?|/math/grade-1/comparison-word-problems-up-to-10-how-many-more
+AXW|Subtraction sentences for comparison word problems up to 10: how many more?|/math/grade-1/subtraction-sentences-for-comparison-word-problems-up-to-10-how-many-more
+VR6|Comparison word problems up to 10: how many fewer?|/math/grade-1/comparison-word-problems-up-to-10-how-many-fewer
+VFM|Subtraction sentences for comparison word problems up to 10: how many fewer?|/math/grade-1/subtraction-sentences-for-comparison-word-problems-up-to-10-how-many-fewer
+VWF|Comparison word problems up to 10: how many more or fewer?|/math/grade-1/comparison-word-problems-up-to-10-how-many-more-or-fewer
+D2J|Subtraction sentences for comparison word problems up to 10: how many more or fewer?|/math/grade-1/subtraction-sentences-for-comparison-word-problems-up-to-10-how-many-more-or-fewer
+Q6Z|Comparison word problems up to 10: what is the larger amount?|/math/grade-1/comparison-word-problems-up-to-10-what-is-the-larger-amount
+AZU|Comparison word problems up to 10: what is the smaller amount?|/math/grade-1/comparison-word-problems-up-to-10-what-is-the-smaller-amount
+6MR|Comparison word problems up to 10|/math/grade-1/comparison-word-problems-up-to-10
 ## Addition and subtraction word problems up to 10
-CJ9|Addition and subtraction word problems with pictures - up to 10
-3M6|Use cube trains to solve addition and subtraction word problems - up to 10
-PQY|Word problems with unknown sums and differences - up to 10
-M6F|Addition and subtraction sentences for word problems - up to 10
-BTB|Word problems with change unknown - up to 10
-TZS|Word problems with start unknown - up to 10
-VU2|Word problems with one addend unknown - up to 10
-PL6|Word problems with both addends unknown - up to 10
-VTP|Word problems involving addition and subtraction - up to 10
-BF9|Match word problems to addition and subtraction sentences - up to 10
+CJ9|Addition and subtraction word problems with pictures - up to 10|/math/grade-1/addition-and-subtraction-word-problems-with-pictures-up-to-10
+3M6|Use cube trains to solve addition and subtraction word problems - up to 10|/math/grade-1/use-cube-trains-to-solve-addition-and-subtraction-word-problems-up-to-10
+PQY|Word problems with unknown sums and differences - up to 10|/math/grade-1/word-problems-with-unknown-sums-and-differences-up-to-10
+M6F|Addition and subtraction sentences for word problems - up to 10|/math/grade-1/addition-and-subtraction-sentences-for-word-problems-up-to-10
+BTB|Word problems with change unknown - up to 10|/math/grade-1/word-problems-with-change-unknown-up-to-10
+TZS|Word problems with start unknown - up to 10|/math/grade-1/word-problems-with-start-unknown-up-to-10
+VU2|Word problems with one addend unknown - up to 10|/math/grade-1/word-problems-with-one-addend-unknown-up-to-10
+PL6|Word problems with both addends unknown - up to 10|/math/grade-1/word-problems-with-both-addends-unknown-up-to-10
+VTP|Word problems involving addition and subtraction - up to 10|/math/grade-1/word-problems-involving-addition-and-subtraction-up-to-10
+BF9|Match word problems to addition and subtraction sentences - up to 10|/math/grade-1/match-word-problems-to-addition-and-subtraction-sentences-up-to-10
 ## Addition strategies up to 20
-Y8Y|Related addition facts
-LXW|Addition sentences using number lines - sums up to 20
-A9Y|Add by counting on - sums up to 20
-HRW|Add doubles - with models
-DFT|Add doubles
-TAZ|Add doubles - complete the sentence
-XAY|Add using doubles plus one
-FRN|Add using doubles minus one
-A8B|Add near doubles
-WL5|Use ten frames to add
-RNZ|Make ten to add
-8B2|Add three numbers - make ten
+Y8Y|Related addition facts|/math/grade-1/related-addition-facts
+LXW|Addition sentences using number lines - sums up to 20|/math/grade-1/addition-sentences-using-number-lines-sums-up-to-20
+A9Y|Add by counting on - sums up to 20|/math/grade-1/add-by-counting-on-sums-up-to-20
+HRW|Add doubles - with models|/math/grade-1/add-doubles-with-models
+DFT|Add doubles|/math/grade-1/add-doubles
+TAZ|Add doubles - complete the sentence|/math/grade-1/add-doubles-complete-the-sentence
+XAY|Add using doubles plus one|/math/grade-1/add-using-doubles-plus-one
+FRN|Add using doubles minus one|/math/grade-1/add-using-doubles-minus-one
+A8B|Add near doubles|/math/grade-1/add-near-doubles
+WL5|Use ten frames to add|/math/grade-1/use-ten-frames-to-add
+RNZ|Make ten to add|/math/grade-1/make-ten-to-add
+8B2|Add three numbers - make ten|/math/grade-1/add-three-numbers-make-ten
 ## Addition up to 20
-HRU|Adding 1
-5ZD|Adding 2
-YJB|Adding 3
-5T3|Adding 4
-ZPK|Adding 5
-RGF|Adding 6
-BVK|Adding 7
-LTE|Adding 8
-H8F|Adding 9
-Q7W|Adding 10
-UFN|Adding 0
-6TM|Addition facts - sums up to 20
-DF7|Sort addition facts - sums up to 20
-UMX|Make a number using addition - sums up to 20
+HRU|Adding 1|/math/grade-1/adding-1
+5ZD|Adding 2|/math/grade-1/adding-2
+YJB|Adding 3|/math/grade-1/adding-3
+5T3|Adding 4|/math/grade-1/adding-4
+ZPK|Adding 5|/math/grade-1/adding-5
+RGF|Adding 6|/math/grade-1/adding-6
+BVK|Adding 7|/math/grade-1/adding-7
+LTE|Adding 8|/math/grade-1/adding-8
+H8F|Adding 9|/math/grade-1/adding-9
+Q7W|Adding 10|/math/grade-1/adding-10
+UFN|Adding 0|/math/grade-1/adding-0
+6TM|Addition facts - sums up to 20|/math/grade-1/addition-facts-sums-up-to-20
+DF7|Sort addition facts - sums up to 20|/math/grade-1/sort-addition-facts-sums-up-to-20
+UMX|Make a number using addition - sums up to 20|/math/grade-1/make-a-number-using-addition-sums-up-to-20
 ## Addition word problems up to 20
-VA2|Addition word problems with models - sums up to 20
-KY5|Addition word problems - sums up to 20
-N5N|Addition sentences for word problems - sums up to 20
-Z7S|Add three numbers - word problems
+VA2|Addition word problems with models - sums up to 20|/math/grade-1/addition-word-problems-with-models-sums-up-to-20
+KY5|Addition word problems - sums up to 20|/math/grade-1/addition-word-problems-sums-up-to-20
+N5N|Addition sentences for word problems - sums up to 20|/math/grade-1/addition-sentences-for-word-problems-sums-up-to-18
+Z7S|Add three numbers - word problems|/math/grade-1/add-three-numbers-word-problems
 ## Subtraction strategies up to 20
-XZB|Related subtraction facts
-DM2|Relate addition and subtraction sentences - up to 20
-MMS|Subtraction sentences using number lines - up to 20
-M2G|Subtract by counting back - up to 20
-6EY|Subtracting to and from 10
-QRP|Use ten frames to subtract
-CLE|Use ten to subtract
-YWW|Use addition to subtract - up to 20
-Q7Y|Fact families - up to 20
-TM2|Subtract by counting on - up to 20
-YUY|Count on and use ten to subtract - up to 20
-LHZ|Subtract doubles
+XZB|Related subtraction facts|/math/grade-1/related-subtraction-facts
+DM2|Relate addition and subtraction sentences - up to 20|/math/grade-1/relate-addition-and-subtraction-sentences-up-to-20
+MMS|Subtraction sentences using number lines - up to 20|/math/grade-1/subtraction-sentences-using-number-lines-up-to-20
+M2G|Subtract by counting back - up to 20|/math/grade-1/subtract-by-counting-back-up-to-20
+6EY|Subtracting to and from 10|/math/grade-1/subtracting-to-and-from-10
+QRP|Use ten frames to subtract|/math/grade-1/use-ten-frames-to-subtract
+CLE|Use ten to subtract|/math/grade-1/use-ten-to-subtract
+YWW|Use addition to subtract - up to 20|/math/grade-1/use-addition-to-subtract-up-to-20
+Q7Y|Fact families - up to 20|/math/grade-1/fact-families-up-to-20
+TM2|Subtract by counting on - up to 20|/math/grade-1/subtract-by-counting-on-up-to-20
+YUY|Count on and use ten to subtract - up to 20|/math/grade-1/count-on-and-use-ten-to-subtract-up-to-20
+LHZ|Subtract doubles|/math/grade-1/subtract-doubles
 ## Subtraction up to 20
-HAQ|Subtracting 1
-FP5|Subtracting 2
-APQ|Subtracting 3
-7E7|Subtracting 4
-U7E|Subtracting 5
-2S3|Subtracting 6
-62E|Subtracting 7
-WMY|Subtracting 8
-YYK|Subtracting 9
-M8B|Subtracting 10
-8DN|Subtracting 0
-PV5|Subtraction facts - up to 20
-8EQ|Sort subtraction facts - up to 20
-JJS|Make a number using subtraction - up to 20
+HAQ|Subtracting 1|/math/grade-1/subtracting-1
+FP5|Subtracting 2|/math/grade-1/subtracting-2
+APQ|Subtracting 3|/math/grade-1/subtracting-3
+7E7|Subtracting 4|/math/grade-1/subtracting-4
+U7E|Subtracting 5|/math/grade-1/subtracting-5
+2S3|Subtracting 6|/math/grade-1/subtracting-6
+62E|Subtracting 7|/math/grade-1/subtracting-7
+WMY|Subtracting 8|/math/grade-1/subtracting-8
+YYK|Subtracting 9|/math/grade-1/subtracting-9
+M8B|Subtracting 10|/math/grade-1/subtracting-10
+8DN|Subtracting 0|/math/grade-1/subtracting-0
+PV5|Subtraction facts - up to 20|/math/grade-1/subtraction-facts-up-to-20
+8EQ|Sort subtraction facts - up to 20|/math/grade-1/sort-subtraction-facts-up-to-20
+JJS|Make a number using subtraction - up to 20|/math/grade-1/make-a-number-using-subtraction-up-to-20
 ## Subtraction word problems up to 20
-REY|Subtraction word problems with models - up to 20
-9Q9|Subtraction word problems - up to 20
-LJA|Subtraction sentences for word problems - up to 20
+REY|Subtraction word problems with models - up to 20|/math/grade-1/subtraction-word-problems-with-models-up-to-20
+9Q9|Subtraction word problems - up to 20|/math/grade-1/subtraction-word-problems-up-to-20
+LJA|Subtraction sentences for word problems - up to 20|/math/grade-1/subtraction-sentences-for-word-problems-up-to-20
 ## Addition and subtraction up to 20
-C78|Addition and subtraction facts - up to 20
-Q8E|Addition and subtraction - ways to make a number
+C78|Addition and subtraction facts - up to 20|/math/grade-1/addition-and-subtraction-facts-up-to-20
+Q8E|Addition and subtraction - ways to make a number|/math/grade-1/addition-and-subtraction-ways-to-make-a-number
 ## Comparison word problems up to 20
-57W|Comparison word problems up to 20: how many more or fewer?
-DXQ|Comparison word problems up to 20: what is the larger amount?
-BN6|Comparison word problems up to 20: what is the smaller amount?
-KDW|Comparison word problems up to 20: part 1
-TNV|Comparison word problems up to 20: part 2
-WWK|Write number sentences for comparison word problems - up to 20
+57W|Comparison word problems up to 20: how many more or fewer?|/math/grade-1/comparison-word-problems-up-to-20-how-many-more-or-fewer
+DXQ|Comparison word problems up to 20: what is the larger amount?|/math/grade-1/comparison-word-problems-up-to-20-what-is-the-larger-amount
+BN6|Comparison word problems up to 20: what is the smaller amount?|/math/grade-1/comparison-word-problems-up-to-20-what-is-the-smaller-amount
+KDW|Comparison word problems up to 20: part 1|/math/grade-1/comparison-word-problems-up-to-20-part-1
+TNV|Comparison word problems up to 20: part 2|/math/grade-1/comparison-word-problems-up-to-20-part-2
+WWK|Write number sentences for comparison word problems - up to 20|/math/grade-1/write-number-sentences-for-comparison-word-problems-up-to-20
 ## Addition and subtraction word problems up to 20
-YZM|Word problems with sum or difference unknown - up to 20
-VJ2|Addition and subtraction sentences for word problems - up to 20
-REU|Word problems with change unknown - up to 20
-VWV|Write number sentences for word problems with change unknown - up to 20
-FCG|Word problems with start unknown - up to 20
-T55|Write number sentences for word problems with start unknown - up to 20
-AS7|Word problems with one addend unknown - up to 20
-9XK|Write number sentences for word problems with one addend unknown - up to 20
-ULJ|Word problems with both addends unknown - up to 20
-C9Q|Use models to solve word problems involving addition and subtraction - up to 20
-VJR|Word problems involving addition and subtraction without comparisons - up to 20
-T9A|Write number sentences for word problems without comparisons - up to 20
-M72|Word problems involving addition and subtraction - up to 20
-CAE|Write number sentences for word problems - up to 20
-9LJ|Match word problems to addition and subtraction sentences - up to 20
+YZM|Word problems with sum or difference unknown - up to 20|/math/grade-1/word-problems-with-sum-or-difference-unknown-up-to-20
+VJ2|Addition and subtraction sentences for word problems - up to 20|/math/grade-1/addition-and-subtraction-sentences-for-word-problems-up-to-20
+REU|Word problems with change unknown - up to 20|/math/grade-1/word-problems-with-change-unknown-up-to-20
+VWV|Write number sentences for word problems with change unknown - up to 20|/math/grade-1/write-number-sentences-for-word-problems-with-change-unknown-up-to-20
+FCG|Word problems with start unknown - up to 20|/math/grade-1/word-problems-with-start-unknown-up-to-20
+T55|Write number sentences for word problems with start unknown - up to 20|/math/grade-1/write-number-sentences-for-word-problems-with-start-unknown-up-to-20
+AS7|Word problems with one addend unknown - up to 20|/math/grade-1/word-problems-with-one-addend-unknown-up-to-20
+9XK|Write number sentences for word problems with one addend unknown - up to 20|/math/grade-1/write-number-sentences-for-word-problems-with-one-addend-unknown-up-to-20
+ULJ|Word problems with both addends unknown - up to 20|/math/grade-1/word-problems-with-both-addends-unknown-up-to-20
+C9Q|Use models to solve word problems involving addition and subtraction - up to 20|/math/grade-1/use-models-to-solve-word-problems-involving-addition-and-subtraction-up-to-20
+VJR|Word problems involving addition and subtraction without comparisons - up to 20|/math/grade-1/word-problems-involving-addition-and-subtraction-without-comparisons-up-to-20
+T9A|Write number sentences for word problems without comparisons - up to 20|/math/grade-1/write-number-sentences-for-word-problems-without-comparisons-up-to-20
+M72|Word problems involving addition and subtraction - up to 20|/math/grade-1/word-problems-involving-addition-and-subtraction-including-comparisons-up-to-20
+CAE|Write number sentences for word problems - up to 20|/math/grade-1/write-number-sentences-for-word-problems-up-to-20
+9LJ|Match word problems to addition and subtraction sentences - up to 20|/math/grade-1/match-word-problems-to-addition-and-subtraction-sentences-up-to-20
 ## True or false equations
-KZ8|Addition and subtraction sentences to 10: which is true?
-BAV|Which sign makes the number sentence true? - up to 10
-AMQ|Addition sentences: true or false?
-XWH|Addition sentences: which is true?
-XRG|Subtraction sentences: true or false?
-A2N|Subtraction sentences: which is true?
-QVL|Addition and subtraction sentences to 20: which is true?
-7JY|Which sign makes the number sentence true?
+KZ8|Addition and subtraction sentences to 10: which is true?|/math/grade-1/addition-and-subtraction-sentences-to-10-which-is-true
+BAV|Which sign makes the number sentence true? - up to 10|/math/grade-1/which-sign-makes-the-number-sentence-true-up-to-10
+AMQ|Addition sentences: true or false?|/math/grade-1/addition-sentences-true-or-false
+XWH|Addition sentences: which is true?|/math/grade-1/addition-sentences-which-is-true
+XRG|Subtraction sentences: true or false?|/math/grade-1/subtraction-sentences-true-or-false
+A2N|Subtraction sentences: which is true?|/math/grade-1/subtraction-sentences-which-is-true
+QVL|Addition and subtraction sentences to 20: which is true?|/math/grade-1/addition-and-subtraction-sentences-to-20-which-is-true
+7JY|Which sign makes the number sentence true?|/math/grade-1/which-sign-makes-the-number-sentence-true
 ## Complete the equation
-N2N|Complete the addition sentence - sums up to 10
-J6J|Complete the subtraction sentence - up to 10
-5BP|Complete the addition sentence - sums up to 20
-ZSR|Complete the subtraction sentence - up to 20
-YKL|Complete the addition or subtraction sentence - up to 20
-W7T|Complete addition and subtraction equations - up to 20
+N2N|Complete the addition sentence - sums up to 10|/math/grade-1/complete-the-addition-sentence-sums-up-to-10
+J6J|Complete the subtraction sentence - up to 10|/math/grade-1/complete-the-subtraction-sentence-up-to-10
+5BP|Complete the addition sentence - sums up to 20|/math/grade-1/complete-the-addition-sentence-sums-up-to-20
+ZSR|Complete the subtraction sentence - up to 20|/math/grade-1/complete-the-subtraction-sentence-up-to-20
+YKL|Complete the addition or subtraction sentence - up to 20|/math/grade-1/complete-the-addition-or-subtraction-sentence-up-to-20
+W7T|Complete addition and subtraction equations - up to 20|/math/grade-1/complete-addition-and-subtraction-equations-up-to-20
 ## Place value
-GU6|Build and break apart teen numbers
-YPB|Place value models up to 20
-VH7|Build and break apart multiples of ten
-MUP|Build two-digit numbers
-EAN|Build and break apart two-digit numbers - with models
-5CG|Place value models for two-digit numbers
-7WF|Build and break apart two-digit numbers - without models
-PQR|Ways to make a number - tens and ones
-CMH|Make teen numbers: addition sentences
-Z9X|Take apart teen numbers: addition sentences
-WE2|Make and take apart teen numbers: addition sentences
-FCJ|Regroup tens and ones - ways to make a number
-EWN|Regroup tens and ones
+GU6|Build and break apart teen numbers|/math/grade-1/build-and-break-apart-teen-numbers
+YPB|Place value models up to 20|/math/grade-1/place-value-models-up-to-20
+VH7|Build and break apart multiples of ten|/math/grade-1/build-and-break-apart-multiples-of-ten
+MUP|Build two-digit numbers|/math/grade-1/build-two-digit-numbers
+EAN|Build and break apart two-digit numbers - with models|/math/grade-1/build-and-break-apart-two-digit-numbers-with-models
+5CG|Place value models for two-digit numbers|/math/grade-1/place-value-models-for-two-digit-numbers
+7WF|Build and break apart two-digit numbers - without models|/math/grade-1/build-and-break-apart-two-digit-numbers-without-models
+PQR|Ways to make a number - tens and ones|/math/grade-1/ways-to-make-a-number-tens-and-ones
+CMH|Make teen numbers: addition sentences|/math/grade-1/make-teen-numbers-addition-sentences
+Z9X|Take apart teen numbers: addition sentences|/math/grade-1/take-apart-teen-numbers-addition-sentences
+WE2|Make and take apart teen numbers: addition sentences|/math/grade-1/make-and-take-apart-teen-numbers-addition-sentences
+FCJ|Regroup tens and ones - ways to make a number|/math/grade-1/regroup-tens-and-ones-ways-to-make-a-number
+EWN|Regroup tens and ones|/math/grade-1/regroup-tens-and-ones
 ## Comparing up to 100
-7UJ|Use place value to compare numbers up to 100
-Z2B|Compare numbers up to 100 using symbols - with models
-FU5|Compare numbers up to 100 using symbols
+7UJ|Use place value to compare numbers up to 100|/math/grade-1/use-place-value-to-compare-numbers-up-to-100
+Z2B|Compare numbers up to 100 using symbols - with models|/math/grade-1/compare-numbers-up-to-100-using-symbols-with-models
+FU5|Compare numbers up to 100 using symbols|/math/grade-1/compare-numbers-up-to-100-using-symbols
 ## Addition and subtraction: multiples of ten
-CLA|Ten more or less
-ASN|Add and subtract ten
-EMK|Add multiples of ten
-9DD|Subtract multiples of ten
+CLA|Ten more or less|/math/grade-1/ten-more-or-less
+ASN|Add and subtract ten|/math/grade-1/add-and-subtract-ten
+EMK|Add multiples of ten|/math/grade-1/add-multiples-of-ten
+9DD|Subtract multiples of ten|/math/grade-1/subtract-multiples-of-ten
 ## Addition: two digits
-FKG|Use models to add a multiple of ten and a one-digit number
-DZN|Add a multiple of ten and a one-digit number
-CSV|Use models to add a multiple of ten and a two-digit number
-LNL|Add a multiple of ten and a two-digit number
-MUX|Use models to add a two-digit and a one-digit number - without regrouping
-5VX|Add a two-digit and a one-digit number - without regrouping
-8M4|Add by counting on - sums to 100
-LTG|Use a hundred chart to add tens or ones - without regrouping
-PS9|Use a hundred chart to add ones - with regrouping
-8RL|Use models to add a two-digit and a one-digit number - with regrouping
-BF6|Add a two-digit and a one-digit number - with regrouping
-GJJ|Use models to add two-digit numbers - without regrouping
-QPL|Use place value to add two-digit numbers - without regrouping
-VZW|Add two-digit numbers without regrouping - sums to 100
-CDU|Use models to add two-digit numbers - with regrouping
-9EZ|Use place value to add two-digit numbers - with regrouping
-QHX|Add two-digit numbers with regrouping - sums to 100
+FKG|Use models to add a multiple of ten and a one-digit number|/math/grade-1/use-models-to-add-a-multiple-of-ten-and-a-one-digit-number
+DZN|Add a multiple of ten and a one-digit number|/math/grade-1/add-a-multiple-of-ten-and-a-one-digit-number
+CSV|Use models to add a multiple of ten and a two-digit number|/math/grade-1/use-models-to-add-a-multiple-of-ten-and-a-two-digit-number
+LNL|Add a multiple of ten and a two-digit number|/math/grade-1/add-a-multiple-of-ten-and-a-two-digit-number
+MUX|Use models to add a two-digit and a one-digit number - without regrouping|/math/grade-1/use-models-to-add-a-two-digit-and-a-one-digit-number-without-regrouping
+5VX|Add a two-digit and a one-digit number - without regrouping|/math/grade-1/add-a-two-digit-and-a-one-digit-number-without-regrouping
+8M4|Add by counting on - sums to 100|/math/grade-1/add-by-counting-on-sums-to-100
+LTG|Use a hundred chart to add tens or ones - without regrouping|/math/grade-1/use-a-hundred-chart-to-add-tens-or-ones-without-regrouping
+PS9|Use a hundred chart to add ones - with regrouping|/math/grade-1/use-a-hundred-chart-to-add-ones-with-regrouping
+8RL|Use models to add a two-digit and a one-digit number - with regrouping|/math/grade-1/use-models-to-add-a-two-digit-and-a-one-digit-number-with-regrouping
+BF6|Add a two-digit and a one-digit number - with regrouping|/math/grade-1/add-a-two-digit-and-a-one-digit-number-with-regrouping
+GJJ|Use models to add two-digit numbers - without regrouping|/math/grade-1/use-models-to-add-two-digit-numbers-without-regrouping
+QPL|Use place value to add two-digit numbers - without regrouping|/math/grade-1/use-place-value-to-add-two-digit-numbers-without-regrouping
+VZW|Add two-digit numbers without regrouping - sums to 100|/math/grade-1/add-two-digit-numbers-without-regrouping-sums-to-100
+CDU|Use models to add two-digit numbers - with regrouping|/math/grade-1/use-models-to-add-two-digit-numbers-with-regrouping
+9EZ|Use place value to add two-digit numbers - with regrouping|/math/grade-1/use-place-value-to-add-two-digit-numbers-with-regrouping
+QHX|Add two-digit numbers with regrouping - sums to 100|/math/grade-1/add-two-digit-numbers-with-regrouping-sums-to-100
 ## Measurement
-D7U|Compare objects: length and height
-46K|Order objects: length and height
-49N|Indirect comparison
-GWG|Measure length with objects
-FBV|Build cube trains to measure length
+D7U|Compare objects: length and height|/math/grade-1/compare-objects-length-and-height
+46K|Order objects: length and height|/math/grade-1/order-objects-length-and-height
+49N|Indirect comparison|/math/grade-1/indirect-comparison
+GWG|Measure length with objects|/math/grade-1/measure-length-with-objects
+FBV|Build cube trains to measure length|/math/grade-1/measure-length-with-cubes
 ## Time
-KKM|Match digital clocks and times
-LBR|Match analog clocks and times with words: to the hour
-TRE|Match analog clocks and times with words: to the half hour
-5FJ|Match analog clocks and times: to the half hour
-7N3|Match analog and digital clocks: to the half hour
-UJM|Read clocks and write times
+KKM|Match digital clocks and times|/math/grade-1/match-digital-clocks-and-times
+LBR|Match analog clocks and times with words: to the hour|/math/grade-1/match-analog-clocks-and-times-to-hour
+TRE|Match analog clocks and times with words: to the half hour|/math/grade-1/match-analog-clocks-and-times-with-words-to-the-half-hour
+5FJ|Match analog clocks and times: to the half hour|/math/grade-1/match-analog-clocks-and-times-to-half-hour
+7N3|Match analog and digital clocks: to the half hour|/math/grade-1/match-analog-and-digital-clocks
+UJM|Read clocks and write times|/math/grade-1/read-clocks-and-write-times
 ## Money
-FT2|Names and values of common coins
+FT2|Names and values of common coins|/math/grade-1/names-and-values-of-common-coins
 ## Data and graphs
-WZF|Which picture graph is correct?
-FC5|Make picture graphs with pictures
-GFA|Interpret picture graphs
-FLF|Make picture graphs with symbols
-XRL|Which tally chart is correct?
-LBV|Interpret tally charts
-CSH|Record data in tables
-KGS|Interpret data in tables
-FFJ|Show data in different ways
-2BX|Interpret picture graphs, tally charts, and tables
-9US|Interpret bar graphs: find the number in one category
-SW5|Interpret bar graphs
-83F|Which bar graph is correct?
+WZF|Which picture graph is correct?|/math/grade-1/which-picture-graph-is-correct
+FC5|Make picture graphs with pictures|/math/grade-1/make-picture-graphs-with-pictures
+GFA|Interpret picture graphs|/math/grade-1/interpret-picture-graphs
+FLF|Make picture graphs with symbols|/math/grade-1/make-picture-graphs-with-symbols
+XRL|Which tally chart is correct?|/math/grade-1/which-tally-chart-is-correct
+LBV|Interpret tally charts|/math/grade-1/interpret-tally-charts
+CSH|Record data in tables|/math/grade-1/record-data-in-tables
+KGS|Interpret data in tables|/math/grade-1/interpret-data-in-tables
+FFJ|Show data in different ways|/math/grade-1/show-data-in-different-ways
+2BX|Interpret picture graphs, tally charts, and tables|/math/grade-1/interpret-picture-graphs-tally-charts-and-tables
+9US|Interpret bar graphs: find the number in one category|/math/grade-1/interpret-bar-graphs-find-the-number-in-one-category
+SW5|Interpret bar graphs|/math/grade-1/interpret-bar-graphs
+83F|Which bar graph is correct?|/math/grade-1/which-bar-graph-is-correct
 ## Two-dimensional shapes
-HV6|Select two-dimensional shapes
-MRF|Name the two-dimensional shape
-VUQ|Count sides and corners
-EML|Compare sides and corners
-GKN|Sort two-dimensional shapes
-YSG|Square corners
-QT9|Equal sides
-DBN|Open and closed shapes
-AW6|Attributes of two-dimensional shapes
-PSZ|Compare shapes using attributes
-Q7Q|Name the two-dimensional shape and explain your answer
-YEU|Compose two-dimensional shapes
-WVF|Compose two-dimensional shapes: which shapes can you make?
+HV6|Select two-dimensional shapes|/math/grade-1/select-two-dimensional-shapes
+MRF|Name the two-dimensional shape|/math/grade-1/name-the-two-dimensional-shape
+VUQ|Count sides and corners|/math/grade-1/count-sides-and-corners
+EML|Compare sides and corners|/math/grade-1/compare-sides-and-corners
+GKN|Sort two-dimensional shapes|/math/grade-1/sort-2D-shapes
+YSG|Square corners|/math/grade-1/square-corners
+QT9|Equal sides|/math/grade-1/equal-sides
+DBN|Open and closed shapes|/math/grade-1/open-and-closed-shapes
+AW6|Attributes of two-dimensional shapes|/math/grade-1/attributes-of-two-dimensional-shapes
+PSZ|Compare shapes using attributes|/math/grade-1/compare-shapes-using-attributes
+Q7Q|Name the two-dimensional shape and explain your answer|/math/grade-1/name-the-two-dimensional-shape-and-explain-your-answer
+YEU|Compose two-dimensional shapes|/math/grade-1/compose-two-dimensional-shapes
+WVF|Compose two-dimensional shapes: which shapes can you make?|/math/grade-1/compose-two-dimensional-shapes-which-shapes-can-you-make
 ## Three-dimensional shapes
-2NN|Two-dimensional and three-dimensional shapes
-7HG|Cubes and rectangular prisms
-J8A|Select three-dimensional shapes
-26D|Name the three-dimensional shape
-Z42|Count vertices, edges, and faces
-6W3|Compare vertices, edges, and faces
-RPX|Identify faces of three-dimensional shapes
-NXF|Identify shapes traced from solids
-7S3|Attributes of three-dimensional shapes
-ZM2|Name the three-dimensional shape and explain your answer
-JTU|Sort three-dimensional shapes
-AME|Compose three-dimensional shapes
-96K|Compose bigger three-dimensional shapes
+2NN|Two-dimensional and three-dimensional shapes|/math/grade-1/two-dimensional-and-three-dimensional-shapes
+7HG|Cubes and rectangular prisms|/math/grade-1/cubes-and-rectangular-prisms
+J8A|Select three-dimensional shapes|/math/grade-1/select-three-dimensional-shapes
+26D|Name the three-dimensional shape|/math/grade-1/name-the-three-dimensional-shape
+Z42|Count vertices, edges, and faces|/math/grade-1/count-vertices-edges-and-faces
+6W3|Compare vertices, edges, and faces|/math/grade-1/compare-vertices-edges-and-faces
+RPX|Identify faces of three-dimensional shapes|/math/grade-1/identify-faces-of-three-dimensional-shapes
+NXF|Identify shapes traced from solids|/math/grade-1/identify-shapes-traced-from-solids
+7S3|Attributes of three-dimensional shapes|/math/grade-1/attributes-of-three-dimensional-shapes
+ZM2|Name the three-dimensional shape and explain your answer|/math/grade-1/name-the-three-dimensional-shape-and-explain-your-answer
+JTU|Sort three-dimensional shapes|/math/grade-1/sort-three-dimensional-shapes
+AME|Compose three-dimensional shapes|/math/grade-1/compose-three-dimensional-shapes
+96K|Compose bigger three-dimensional shapes|/math/grade-1/compose-bigger-three-dimensional-shapes
 ## Venn diagrams
-PNU|Count shapes in a Venn diagram
-C8D|Sort shapes into a Venn diagram
-GT8|Create bar graphs
+PNU|Count shapes in a Venn diagram|/math/grade-1/count-shapes-in-a-venn-diagram
+C8D|Sort shapes into a Venn diagram|/math/grade-1/sort-shapes-into-a-venn-diagram
+GT8|Create bar graphs|/math/grade-1/create-bar-graphs
 ## Fractions
-HVX|Equal parts - 2 and 4 equal parts
-UFC|Identify halves
-TP9|Identify fourths
-WVL|Identify halves and fourths
-GF9|Make halves
-ALQ|Make fourths
-X5A|Make halves and fourths
-YJR|Make halves and fourths in different ways
-NZT|Compare halves and fourths
+HVX|Equal parts - 2 and 4 equal parts|/math/grade-1/equal-parts-2-and-4-equal-parts
+UFC|Identify halves|/math/grade-1/identify-halves
+TP9|Identify fourths|/math/grade-1/identify-fourths
+WVL|Identify halves and fourths|/math/grade-1/identify-halves-and-fourths
+GF9|Make halves|/math/grade-1/make-halves
+ALQ|Make fourths|/math/grade-1/make-fourths
+X5A|Make halves and fourths|/math/grade-1/make-halves-and-fourths
+YJR|Make halves and fourths in different ways|/math/grade-1/make-halves-and-fourths-in-different-ways
+NZT|Compare halves and fourths|/math/grade-1/compare-halves-and-fourths

@@ -8,6 +8,7 @@ This repo is a **copy of Sage's Lesson Den** (repo `chrisjannenga/sage-lesson-de
 | Theme | Lavender/pink background, orange accent | Blue: `--bg #EAF2FC`, `--accent #1F6FD1` (white text on it), navy dark mode. Language Arts changed from pink to brick red (`--ela #B23A1E`) |
 | Mascot | Orange tabby cat, `components/Cat.tsx` | German Shepherd puppy, `components/Dog.tsx` (same moods: open, happy, sleepy). Coat tokens `--fur` (tan), `--fur-dark` (black saddle and ears), `--ear`, `--muzzle`. Icons in `app/icon.svg` and `app/apple-icon.tsx` |
 | 100% message | Purr-fect! | Paw-some! |
+| IXL links | Footer links to the skill plans only | Each IXL lesson row also has an "Open in IXL" link to that skill. Rows in `schedule.json` carry the skill's IXL path as an optional 4th element (`[code, name, category, path]`), read from the `CODE|Name|/path` skill lists; `lessonsOf()` turns it into `Lesson.url`. A row is a `.lrow` wrapper holding the tick `<label>` and the link, so tapping the link never ticks. Ids are unchanged |
 | Reading & Writing | Warrior Cats 30 min daily, book-report writing prompts, monthly book report | 1st grade: 15 min daily reading that varies by weekday, a monthly theme (`MONTHS` in `build2.py`) with 5 short weekly prompts per month, and a monthly "book share" (tag "Monthly book share"). Same `read-`/`write-`/`report-` ids |
 | Redis key | `sage-den:done` | `chase-den:done` |
 | localStorage keys | `sage-den-done-v2`, `sage-den-pending-v2` | `chase-den-done-v1`, `chase-den-pending-v1` |

@@ -17,6 +17,7 @@ Chase's daily homeschool plan as a Next.js app: a Today view, a Catch-up list an
   - every school day, 15 minutes of reading that changes by weekday (read aloud to a grown-up, listen and find 3 words, reread a favorite...), with a book idea for the month's theme,
   - a short weekly writing prompt (draw and write 2-3 sentences) on the last school day of each week, some tied to the calendar: winter break, Valentine's, Presidents Day, spring break, Earth Day, Mother's Day,
   - a monthly book share on the last school day of Dec through May: draw the best part of a favorite book, write a sentence, tell a grown-up.
+- Every IXL lesson has an **Open in IXL** button that opens that exact skill in a new tab (on the phone it shortens to "IXL"). Sign the tablet's browser in to IXL as Chase once, and the practice is saved to his account. Ticking the lesson in the Den is still a separate tap.
 - One user, no sign-in. Anyone with the web address can see and tick lessons, so keep the address to yourselves.
 
 ## Try it on your computer

@@ -1,87 +1,87 @@
 ## Civics
-rules-and-laws|Rules and laws
-authority-figures|Authority figures
-government-services|Government services
-good-citizenship|Good citizenship
+rules-and-laws|Rules and laws|/social-studies/grade-1/rules-and-laws
+authority-figures|Authority figures|/social-studies/grade-1/authority-figures
+government-services|Government services|/social-studies/grade-1/government-services
+good-citizenship|Good citizenship|/social-studies/grade-1/good-citizenship
 ## American symbols and landmarks
-identify-american-symbols|Identify American symbols
-identify-american-landmarks-and-monuments|Identify American landmarks and monuments
-the-american-flag|The American flag
-pledge-of-allegiance|Pledge of Allegiance
+identify-american-symbols|Identify American symbols|/social-studies/grade-1/identify-american-symbols
+identify-american-landmarks-and-monuments|Identify American landmarks and monuments|/social-studies/grade-1/identify-american-landmarks-and-monuments
+the-american-flag|The American flag|/social-studies/grade-1/the-american-flag
+pledge-of-allegiance|Pledge of Allegiance|/social-studies/grade-1/pledge-of-allegiance
 ## Community
-what-is-a-community|What is a community?
-jobs-community-helpers-do|Jobs community helpers do
-tools-community-helpers-use|Tools community helpers use
-compare-cities-and-rural-areas|Compare cities and rural areas
+what-is-a-community|What is a community?|/social-studies/grade-1/what-is-a-community
+jobs-community-helpers-do|Jobs community helpers do|/social-studies/grade-1/jobs-community-helpers-do
+tools-community-helpers-use|Tools community helpers use|/social-studies/grade-1/tools-community-helpers-use
+compare-cities-and-rural-areas|Compare cities and rural areas|/social-studies/grade-1/compare-cities-and-rural-areas
 ## Read along about holidays
-christmas|Christmas
-d-a-de-los-muertos|Día de los Muertos
-easter|Easter
-hanukkah|Hanukkah
-holi|Holi
-independence-day|Independence Day
-kwanzaa|Kwanzaa
-lunar-new-year|Lunar New Year
-martin-luther-king-jr-day|Martin Luther King Jr. Day
-memorial-day|Memorial Day
-presidents-day|Presidents' Day
-ramadan|Ramadan
-rosh-hashanah|Rosh Hashanah
-thanksgiving|Thanksgiving
+christmas|Christmas|/social-studies/grade-1/christmas
+d-a-de-los-muertos|Día de los Muertos|/social-studies/grade-1/d-a-de-los-muertos
+easter|Easter|/social-studies/grade-1/easter
+hanukkah|Hanukkah|/social-studies/grade-1/hanukkah
+holi|Holi|/social-studies/grade-1/holi
+independence-day|Independence Day|/social-studies/grade-1/independence-day
+kwanzaa|Kwanzaa|/social-studies/grade-1/kwanzaa
+lunar-new-year|Lunar New Year|/social-studies/grade-1/lunar-new-year
+martin-luther-king-jr-day|Martin Luther King Jr. Day|/social-studies/grade-1/martin-luther-king-jr-day
+memorial-day|Memorial Day|/social-studies/grade-1/memorial-day
+presidents-day|Presidents' Day|/social-studies/grade-1/presidents-day
+ramadan|Ramadan|/social-studies/grade-1/ramadan
+rosh-hashanah|Rosh Hashanah|/social-studies/grade-1/rosh-hashanah
+thanksgiving|Thanksgiving|/social-studies/grade-1/thanksgiving
 ## Then and now
-then-and-now-transportation-and-communication|Then and now: transportation and communication
-then-and-now-home-and-school|Then and now: home and school
-then-and-now-work-and-play|Then and now: work and play
+then-and-now-transportation-and-communication|Then and now: transportation and communication|/social-studies/grade-1/then-and-now-transportation-and-communication
+then-and-now-home-and-school|Then and now: home and school|/social-studies/grade-1/then-and-now-home-and-school
+then-and-now-work-and-play|Then and now: work and play|/social-studies/grade-1/then-and-now-work-and-play
 ## Read along about famous people
-benjamin-franklin|Benjamin Franklin
-paul-revere|Paul Revere
-george-washington|George Washington
-thomas-jefferson|Thomas Jefferson
-davy-crockett|Davy Crockett
-john-deere|John Deere
-abraham-lincoln|Abraham Lincoln
-frederick-douglass|Frederick Douglass
-harriet-tubman|Harriet Tubman
-susan-b-anthony|Susan B. Anthony
-sitting-bull|Sitting Bull
-thomas-edison|Thomas Edison
-theodore-roosevelt|Theodore Roosevelt
-george-washington-carver|George Washington Carver
-helen-keller|Helen Keller
-amelia-earhart|Amelia Earhart
-thurgood-marshall|Thurgood Marshall
-rosa-parks|Rosa Parks
-jackie-robinson|Jackie Robinson
-martin-luther-king-jr|Martin Luther King Jr.
-neil-armstrong|Neil Armstrong
-bill-gates|Bill Gates
+benjamin-franklin|Benjamin Franklin|/social-studies/grade-1/benjamin-franklin
+paul-revere|Paul Revere|/social-studies/grade-1/paul-revere
+george-washington|George Washington|/social-studies/grade-1/george-washington
+thomas-jefferson|Thomas Jefferson|/social-studies/grade-1/thomas-jefferson
+davy-crockett|Davy Crockett|/social-studies/grade-1/davy-crockett
+john-deere|John Deere|/social-studies/grade-1/john-deere
+abraham-lincoln|Abraham Lincoln|/social-studies/grade-1/abraham-lincoln
+frederick-douglass|Frederick Douglass|/social-studies/grade-1/frederick-douglass
+harriet-tubman|Harriet Tubman|/social-studies/grade-1/harriet-tubman
+susan-b-anthony|Susan B. Anthony|/social-studies/grade-1/susan-b-anthony
+sitting-bull|Sitting Bull|/social-studies/grade-1/sitting-bull
+thomas-edison|Thomas Edison|/social-studies/grade-1/thomas-edison
+theodore-roosevelt|Theodore Roosevelt|/social-studies/grade-1/theodore-roosevelt
+george-washington-carver|George Washington Carver|/social-studies/grade-1/george-washington-carver
+helen-keller|Helen Keller|/social-studies/grade-1/helen-keller
+amelia-earhart|Amelia Earhart|/social-studies/grade-1/amelia-earhart
+thurgood-marshall|Thurgood Marshall|/social-studies/grade-1/thurgood-marshall
+rosa-parks|Rosa Parks|/social-studies/grade-1/rosa-parks
+jackie-robinson|Jackie Robinson|/social-studies/grade-1/jackie-robinson
+martin-luther-king-jr|Martin Luther King Jr.|/social-studies/grade-1/martin-luther-king-jr
+neil-armstrong|Neil Armstrong|/social-studies/grade-1/neil-armstrong
+bill-gates|Bill Gates|/social-studies/grade-1/bill-gates
 ## Physical geography
-identify-earths-land-features|Identify Earth's land features
-identify-earths-water-features|Identify Earth's water features
-identify-human-and-physical-features|Identify human and physical features
+identify-earths-land-features|Identify Earth's land features|/social-studies/grade-1/identify-earths-land-features
+identify-earths-water-features|Identify Earth's water features|/social-studies/grade-1/identify-earths-water-features
+identify-human-and-physical-features|Identify human and physical features|/social-studies/grade-1/identify-human-and-physical-features
 ## Location words
-left-and-right|Left and right
-above-below-next-to-and-between|Above, below, next to, and between
-use-location-words|Use location words
+left-and-right|Left and right|/social-studies/grade-1/left-and-right
+above-below-next-to-and-between|Above, below, next to, and between|/social-studies/grade-1/above-below-next-to-and-between
+use-location-words|Use location words|/social-studies/grade-1/use-location-words
 ## Maps
-introduction-to-maps|Introduction to maps
-use-cardinal-directions|Use cardinal directions
-use-a-map-key|Use a map key
-use-maps-of-the-community|Use maps of the community
+introduction-to-maps|Introduction to maps|/social-studies/grade-1/introduction-to-maps
+use-cardinal-directions|Use cardinal directions|/social-studies/grade-1/use-cardinal-directions
+use-a-map-key|Use a map key|/social-studies/grade-1/use-a-map-key
+use-maps-of-the-community|Use maps of the community|/social-studies/grade-1/use-maps-of-the-community
 ## Economics
-needs-and-wants|Needs and wants
-scarcity-and-choices|Scarcity and choices
-goods-and-services|Goods and services
-producers-and-consumers|Producers and consumers
-natural-resources|Natural resources
-trade-and-money|Trade and money
-spending-and-saving-money|Spending and saving money
-work-and-jobs|Work and jobs
+needs-and-wants|Needs and wants|/social-studies/grade-1/needs-and-wants
+scarcity-and-choices|Scarcity and choices|/social-studies/grade-1/scarcity-and-choices
+goods-and-services|Goods and services|/social-studies/grade-1/goods-and-services
+producers-and-consumers|Producers and consumers|/social-studies/grade-1/producers-and-consumers
+natural-resources|Natural resources|/social-studies/grade-1/natural-resources
+trade-and-money|Trade and money|/social-studies/grade-1/trade-and-money
+spending-and-saving-money|Spending and saving money|/social-studies/grade-1/spending-and-saving-money
+work-and-jobs|Work and jobs|/social-studies/grade-1/work-and-jobs
 ## Evaluate sources
-which-source-should-you-use|Which source should you use?
-identify-facts-and-opinions|Identify facts and opinions
+which-source-should-you-use|Which source should you use?|/social-studies/grade-1/which-source-should-you-use
+identify-facts-and-opinions|Identify facts and opinions|/social-studies/grade-1/identify-facts-and-opinions
 ## Order events
-days-of-the-week|Days of the week
-months-of-the-year|Months of the year
-use-time-order-words|Use time-order words
-introduction-to-timelines|Introduction to timelines
+days-of-the-week|Days of the week|/social-studies/grade-1/days-of-the-week
+months-of-the-year|Months of the year|/social-studies/grade-1/months-of-the-year
+use-time-order-words|Use time-order words|/social-studies/grade-1/use-time-order-words
+introduction-to-timelines|Introduction to timelines|/social-studies/grade-1/introduction-to-timelines

@@ -1,88 +1,88 @@
 ## Shapes and colors
-FRJ|Classify objects by two-dimensional shape
-4V2|Sort objects by two-dimensional shape
-X2M|Classify objects by three-dimensional shape
-H85|Sort objects by three-dimensional shape
-LDQ|Classify objects by color
-KYX|Sort objects by color
+FRJ|Classify objects by two-dimensional shape|/science/grade-1/classify-objects-by-two-dimensional-shape
+4V2|Sort objects by two-dimensional shape|/science/grade-1/sort-objects-by-two-dimensional-shape
+X2M|Classify objects by three-dimensional shape|/science/grade-1/classify-objects-by-three-dimensional-shape
+H85|Sort objects by three-dimensional shape|/science/grade-1/sort-objects-by-three-dimensional-shape
+LDQ|Classify objects by color|/science/grade-1/classify-objects-by-color
+KYX|Sort objects by color|/science/grade-1/sort-objects-by-color
 ## Materials
-YKA|Classify objects by texture
-DYP|Sort objects by texture
-NQV|Classify objects by material
-W8A|Sort objects by material
-TJK|Classify objects by shape, color, material, and texture
-R84|Describe objects
-N8X|Choose materials to build a mop
+YKA|Classify objects by texture|/science/grade-1/classify-objects-by-texture
+DYP|Sort objects by texture|/science/grade-1/sort-objects-by-texture
+NQV|Classify objects by material|/science/grade-1/classify-objects-by-material
+W8A|Sort objects by material|/science/grade-1/sort-objects-by-material
+TJK|Classify objects by shape, color, material, and texture|/science/grade-1/classify-objects-by-shape-color-material-and-texture
+R84|Describe objects|/science/grade-1/describe-objects
+N8X|Choose materials to build a mop|/science/grade-1/choose-materials-to-build-a-mop
 ## Comparing
-F9A|Long and short
-PJW|Light and heavy
-2U2|Hot and cold
-RRN|Fast and slow
+F9A|Long and short|/science/grade-1/long-and-short
+PJW|Light and heavy|/science/grade-1/light-and-heavy
+2U2|Hot and cold|/science/grade-1/hot-and-cold
+RRN|Fast and slow|/science/grade-1/fast-and-slow
 ## States of matter
-FB2|Classify solids and liquids
-AKP|Identify solids and liquids
+FB2|Classify solids and liquids|/science/grade-1/classify-solids-and-liquids
+AKP|Identify solids and liquids|/science/grade-1/identify-solids-and-liquids
 ## Heating and cooling
-PVT|Changes caused by heating and cooling
+PVT|Changes caused by heating and cooling|/science/grade-1/changes-caused-by-heating-and-cooling
 ## Light and sound
-XJM|More light or less light
-MUQ|Investigate shadows
-2WY|Which lets light go through?
-MHF|How do we use light and sound to communicate?
+XJM|More light or less light|/science/grade-1/more-light-or-less-light
+MUQ|Investigate shadows|/science/grade-1/investigate-shadows
+2WY|Which lets light go through?|/science/grade-1/which-lets-light-go-through
+MHF|How do we use light and sound to communicate?|/science/grade-1/how-do-we-use-light-and-sound-to-communicate
 ## Force and motion
-8PC|Push and pull
-6UX|Investigate pushes and pulls
-6WG|The way things move
-A2J|What objects can a magnet pull?
-RXA|How do magnets push and pull each other?
+8PC|Push and pull|/science/grade-1/push-and-pull
+6UX|Investigate pushes and pulls|/science/grade-1/investigate-pushes-and-pulls
+6WG|The way things move|/science/grade-1/the-way-things-move
+A2J|What objects can a magnet pull?|/science/grade-1/what-objects-can-a-magnet-pull
+RXA|How do magnets push and pull each other?|/science/grade-1/how-do-magnets-push-and-pull-each-other
 ## Animals
-QLY|What do animals need to survive?
-GJP|How do animals use their body parts?
-3Q2|Match animals to their parents
-Y2P|Behaviors that help baby animals survive
-UHL|Where do dromedary camels and polar bears live?
-PKA|Where do giraffes and beavers live?
-SFP|Where do whale sharks and tree frogs live?
-KVJ|The five senses
-BS8|Read animal life cycle diagrams
+QLY|What do animals need to survive?|/science/grade-1/what-do-animals-need-to-survive
+GJP|How do animals use their body parts?|/science/grade-1/how-do-animals-use-their-body-parts
+3Q2|Match animals to their parents|/science/grade-1/match-animals-to-their-parents
+Y2P|Behaviors that help baby animals survive|/science/grade-1/behaviors-that-help-baby-animals-survive
+UHL|Where do dromedary camels and polar bears live?|/science/grade-1/where-do-dromedary-camels-and-polar-bears-live
+PKA|Where do giraffes and beavers live?|/science/grade-1/where-do-giraffes-and-beavers-live
+SFP|Where do whale sharks and tree frogs live?|/science/grade-1/where-do-whale-sharks-and-tree-frogs-live
+KVJ|The five senses|/science/grade-1/the-five-senses
+BS8|Read animal life cycle diagrams|/science/grade-1/read-animal-life-cycle-diagrams
 ## Plants
-R2D|What do plants need to survive?
-M8P|Identify plant parts
-WFZ|Identify what plant parts do
-FXN|Match plants to their parents
-ED7|Identify types of plants
-FT7|Where do water lilies and saguaros live?
-ZUP|Where do bearberries and powdery strap air plants live?
-ZML|Where do turtle grass and giant sequoias live?
+R2D|What do plants need to survive?|/science/grade-1/what-do-plants-need-to-survive
+M8P|Identify plant parts|/science/grade-1/identify-plant-parts
+WFZ|Identify what plant parts do|/science/grade-1/identify-what-plant-parts-do
+FXN|Match plants to their parents|/science/grade-1/match-plants-to-their-parents
+ED7|Identify types of plants|/science/grade-1/identify-types-of-plants
+FT7|Where do water lilies and saguaros live?|/science/grade-1/where-do-water-lilies-and-saguaros-live
+ZUP|Where do bearberries and powdery strap air plants live?|/science/grade-1/where-do-bearberries-and-powdery-strap-air-plants-live
+ZML|Where do turtle grass and giant sequoias live?|/science/grade-1/where-do-turtle-grass-and-giant-sequoias-live
 ## Living things
-CWV|Identify living and nonliving things
-NDK|Identify plants and animals
-V8M|Compare plants and animals
-2BP|Compare young living things to their parents
+CWV|Identify living and nonliving things|/science/grade-1/identify-living-and-nonliving-things
+NDK|Identify plants and animals|/science/grade-1/identify-plants-and-animals
+V8M|Compare plants and animals|/science/grade-1/compare-plants-and-animals
+2BP|Compare young living things to their parents|/science/grade-1/compare-young-living-things-to-their-parents
 ## Ecosystems
-AL2|How do living things change their environments to meet their needs?
-FKA|How do gray squirrels change the forest to meet their needs?
-FKH|Food chains
+AL2|How do living things change their environments to meet their needs?|/science/grade-1/how-do-living-things-change-their-environments-to-meet-their-needs
+FKA|How do gray squirrels change the forest to meet their needs?|/science/grade-1/how-do-gray-squirrels-change-the-forest-to-meet-their-needs
+FKH|Food chains|/science/grade-1/food-chains
 ## Earth's resources
-YGW|Earth materials: water, rocks, and soil
-P7N|Bodies of water
-TC2|Classify rocks and minerals
-EQT|Types of soils
-LFQ|Natural resources
+YGW|Earth materials: water, rocks, and soil|/science/grade-1/earth-materials-water-rocks-and-soil
+P7N|Bodies of water|/science/grade-1/bodies-of-water
+TC2|Classify rocks and minerals|/science/grade-1/classify-rocks-and-minerals
+EQT|Types of soils|/science/grade-1/types-of-soils
+LFQ|Natural resources|/science/grade-1/natural-resources
 ## Human impacts
-7XX|Reduce, reuse, recycle
+7XX|Reduce, reuse, recycle|/science/grade-1/reduce-reuse-recycle
 ## Weather
-JEF|Describe the weather
-CTU|Investigate sunlight and shade
-2Z8|Types of precipitation
-T5B|Weather patterns
-QBW|Severe weather: blizzards
-DZR|Severe weather: tornadoes
-RZQ|Severe weather: hurricanes
+JEF|Describe the weather|/science/grade-1/describe-the-weather
+CTU|Investigate sunlight and shade|/science/grade-1/investigate-sunlight-and-shade
+2Z8|Types of precipitation|/science/grade-1/types-of-precipitation
+T5B|Weather patterns|/science/grade-1/weather-patterns
+QBW|Severe weather: blizzards|/science/grade-1/severe-weather-blizzards
+DZR|Severe weather: tornadoes|/science/grade-1/severe-weather-tornadoes
+RZQ|Severe weather: hurricanes|/science/grade-1/severe-weather-hurricanes
 ## Astronomy
-8WZ|The daytime sky
-LTS|The night sky
-CLR|Seasonal daylight patterns
+8WZ|The daytime sky|/science/grade-1/the-daytime-sky
+LTS|The night sky|/science/grade-1/the-night-sky
+CLR|Seasonal daylight patterns|/science/grade-1/seasonal-daylight-patterns
 ## Engineering practices
-BY6|Design a race car track
-AXU|Design a sunshade
-6LR|Design knee pads
+BY6|Design a race car track|/science/grade-1/design-a-race-car-track
+AXU|Design a sunshade|/science/grade-1/design-a-sunshade
+6LR|Design knee pads|/science/grade-1/design-knee-pads

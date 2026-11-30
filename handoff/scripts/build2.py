@@ -6,8 +6,9 @@ Chase: 1st grade, Arizona. The skill lists in ../data/ come from ixl_extract.py.
 optional: a subject is planned only if its skill list exists in ../data/.
 
 Skill list formats (same as Sage's Den, see docs/PROJECT_GUIDE.md section 9):
-  math_raw.txt, ela_raw.txt, sci_raw.txt   "## Category" lines, then "CODE|Skill name" lines, in IXL order
-  ss_raw.txt                               "## A. Category" lines, then "url-slug|Skill name" lines
+  math_raw.txt, ela_raw.txt, sci_raw.txt   "## Category" lines, then "CODE|Skill name|/ixl/path" lines, in IXL order
+  ss_raw.txt                               "## Category" lines, then "url-slug|Skill name|/ixl/path" lines
+  The /ixl/path (e.g. /math/grade-1/skip-count-by-fives) is optional; it makes the "Open in IXL" link.
   done_<key>.txt                           optional, comma-separated codes/slugs already finished
                                            (done_m.txt, done_e.txt, done_s.txt, done_h.txt)
 Categories stay in the order they appear in the file.
@@ -25,7 +26,8 @@ def parse(fn):
         if ln.startswith('## '):
             cat = re.sub(r'^[A-Z]\. ', '', ln[3:]); continue
         if ln.strip():
-            c, n = ln.split('|', 1); out.append({'code': c.strip(), 'name': n.strip(), 'category': cat})
+            f = [x.strip() for x in ln.split('|')]
+            out.append({'code': f[0], 'name': f[1], 'category': cat, 'path': f[2] if len(f) > 2 else ''})
     return out
 
 
@@ -71,7 +73,8 @@ for i, x in enumerate(sd, 1):
         take[k] += 1
     for k, v in streams.items():
         chunk = v[idx[k]:idx[k] + take[k]]; idx[k] += take[k]
-        day[k] = [[l['code'], l['name'], l['category']] for l in chunk]
+        # Row: [code, name, category, IXL path]. The path makes the "Open in IXL" link; the id is still the code.
+        day[k] = [[l['code'], l['name'], l['category']] + ([l['path']] if l['path'] else []) for l in chunk]
     days.append(day)
 assert all(idx[k] == len(streams[k]) for k in streams)
 

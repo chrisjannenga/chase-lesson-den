@@ -1,274 +1,274 @@
 ## Consonants and vowels
-SYL|Find the vowels in a word
+SYL|Find the vowels in a word|/ela/grade-1/find-the-vowels-in-a-word
 ## Rhyming
-X6Q|Choose the picture that rhymes with the word
-GNM|Which word does not rhyme?
-JN5|Complete the rhyme
-GKP|Complete the poem with a word that rhymes
+X6Q|Choose the picture that rhymes with the word|/ela/grade-1/choose-the-picture-that-rhymes-with-the-word
+GNM|Which word does not rhyme?|/ela/grade-1/which-word-does-not-rhyme
+JN5|Complete the rhyme|/ela/grade-1/complete-the-rhyme
+GKP|Complete the poem with a word that rhymes|/ela/grade-1/complete-the-poem-with-a-word-that-rhymes
 ## Syllables
-75Z|How many syllables does the word have?
-X7C|Sort by the number of syllables
+75Z|How many syllables does the word have?|/ela/grade-1/how-many-syllables-does-the-word-have
+X7C|Sort by the number of syllables|/ela/grade-1/sort-by-the-number-of-syllables
 ## Phoneme blending and segmenting
-WP2|Blend each sound in a word together
-ZUQ|Identify each sound in a word
-6BW|Put the sounds in order
+WP2|Blend each sound in a word together|/ela/grade-1/blend-each-sound-in-a-word-together
+ZUQ|Identify each sound in a word|/ela/grade-1/identify-each-sound-in-a-word
+6BW|Put the sounds in order|/ela/grade-1/put-the-sounds-in-order
 ## Phoneme manipulation
-EAS|Change the first sound in a word
-VXD|Change the last sound in a word
-5GE|Change the vowel sound in a word
-4W5|Change the sound in a word: review
+EAS|Change the first sound in a word|/ela/grade-1/change-the-first-sound-in-a-word
+VXD|Change the last sound in a word|/ela/grade-1/change-the-last-sound-in-a-word
+5GE|Change the vowel sound in a word|/ela/grade-1/change-the-vowel-sound-in-a-word
+4W5|Change the sound in a word: review|/ela/grade-1/change-the-sound-in-a-word-review
 ## Consonant sounds and letters
-2UE|Which two words start with the same sound?
-J2G|Which two words end with the same sound?
-EAD|Which letter does the word start with?
-VYN|Which letter does the word end with?
+2UE|Which two words start with the same sound?|/ela/grade-1/which-two-words-start-with-the-same-sound
+J2G|Which two words end with the same sound?|/ela/grade-1/which-two-words-end-with-the-same-sound
+EAD|Which letter does the word start with?|/ela/grade-1/which-letter-does-the-word-start-with
+VYN|Which letter does the word end with?|/ela/grade-1/which-letter-does-the-word-end-with
 ## Consonant digraphs
-2FQ|Choose the correct digraph
-L78|Complete the word with the right digraph
+2FQ|Choose the correct digraph|/ela/grade-1/choose-the-correct-digraph
+L78|Complete the word with the right digraph|/ela/grade-1/complete-the-word-with-the-right-digraph
 ## Short a
-A57|Choose the short a word that matches the picture: set 1
-BPE|Read words with am and an: set 1
-LWH|Complete the short a word: set 1
-BEB|Choose the short a sentence that matches the picture
-H2Y|Choose the short a word that matches the picture: set 2
-LVR|Complete the short a word: set 2
+A57|Choose the short a word that matches the picture: set 1|/ela/grade-1/choose-the-short-a-word-that-matches-the-picture-set-1
+BPE|Read words with am and an: set 1|/ela/grade-1/read-words-with-am-and-an-set-1
+LWH|Complete the short a word: set 1|/ela/grade-1/complete-the-short-a-word-set-1
+BEB|Choose the short a sentence that matches the picture|/ela/grade-1/choose-the-short-a-sentence-that-matches-the-picture
+H2Y|Choose the short a word that matches the picture: set 2|/ela/grade-1/choose-the-short-a-word-that-matches-the-picture-set-2
+LVR|Complete the short a word: set 2|/ela/grade-1/complete-the-short-a-word-set-2
 ## Short e
-CDT|Choose the picture that matches the short e word: set 1
-HXK|Complete the short e word: set 1
-U73|Choose the short e sentence that matches the picture: set 1
-RSG|Choose the picture that matches the short e word: set 2
-L65|Complete the short e word: set 2
-ZUB|Choose the short e sentence that matches the picture: set 2
+CDT|Choose the picture that matches the short e word: set 1|/ela/grade-1/choose-the-picture-that-matches-the-short-e-word-set-1
+HXK|Complete the short e word: set 1|/ela/grade-1/complete-the-short-e-word-set-1
+U73|Choose the short e sentence that matches the picture: set 1|/ela/grade-1/choose-the-short-e-sentence-that-matches-the-picture-set-1
+RSG|Choose the picture that matches the short e word: set 2|/ela/grade-1/choose-the-picture-that-matches-the-short-e-word-set-2
+L65|Complete the short e word: set 2|/ela/grade-1/complete-the-short-e-word-set-2
+ZUB|Choose the short e sentence that matches the picture: set 2|/ela/grade-1/choose-the-short-e-sentence-that-matches-the-picture-set-2
 ## Short i
-87T|Choose the short i word that matches the picture: set 1
-NSX|Complete the short i words
-EH5|Choose the short i sentence that matches the picture
+87T|Choose the short i word that matches the picture: set 1|/ela/grade-1/choose-the-short-i-word-that-matches-the-picture-set-1
+NSX|Complete the short i words|/ela/grade-1/complete-the-short-i-words
+EH5|Choose the short i sentence that matches the picture|/ela/grade-1/choose-the-short-i-sentence-that-matches-the-picture
 ## Short o
-MFT|Choose the short o word that matches the picture: set 1
-QHE|Complete the short o word: set 1
-UKW|Choose the short o sentence that matches the picture: set 1
-WD5|Complete the short o word: set 2
-EPZ|Choose the short o sentence that matches the picture: set 2
+MFT|Choose the short o word that matches the picture: set 1|/ela/grade-1/choose-the-short-o-word-that-matches-the-picture
+QHE|Complete the short o word: set 1|/ela/grade-1/complete-the-short-o-word-set-1
+UKW|Choose the short o sentence that matches the picture: set 1|/ela/grade-1/choose-the-short-o-sentence-that-matches-the-picture-set-1
+WD5|Complete the short o word: set 2|/ela/grade-1/complete-the-short-o-word-set-2
+EPZ|Choose the short o sentence that matches the picture: set 2|/ela/grade-1/choose-the-short-o-sentence-that-matches-the-picture-set-2
 ## Short u
-VKE|Choose the picture that matches the short u word: set 1
-EGH|Complete the short u word
-SSP|Choose the short u sentence that matches the picture
-ADQ|Choose the picture that matches the short u word: set 2
+VKE|Choose the picture that matches the short u word: set 1|/ela/grade-1/choose-the-picture-that-matches-the-short-u-word-set-1
+EGH|Complete the short u word|/ela/grade-1/complete-the-short-u-word
+SSP|Choose the short u sentence that matches the picture|/ela/grade-1/choose-the-short-u-sentence-that-matches-the-picture
+ADQ|Choose the picture that matches the short u word: set 2|/ela/grade-1/choose-the-picture-that-matches-the-short-u-word-set-2
 ## Short vowels: mixed
-NZK|Identify the short vowel sound in a word
-KGL|Complete the word with the right short vowel
-X6L|Read short vowel words: set 1
-N63|Read short vowel words: set 2
-DTD|Change one letter to make a new word
-J86|Spell the short vowel word
-KJY|Read words with digraphs and trigraphs
-EN9|Complete the sentence with the correct short vowel word
+NZK|Identify the short vowel sound in a word|/ela/grade-1/identify-the-short-vowel-sound-in-a-word
+KGL|Complete the word with the right short vowel|/ela/grade-1/complete-the-word-with-the-right-short-vowel
+X6L|Read short vowel words: set 1|/ela/grade-1/read-short-vowel-words-set-1
+N63|Read short vowel words: set 2|/ela/grade-1/read-short-vowel-words-set-2
+DTD|Change one letter to make a new word|/ela/grade-1/change-one-letter-to-make-a-new-word
+J86|Spell the short vowel word|/ela/grade-1/spell-the-short-vowel-word
+KJY|Read words with digraphs and trigraphs|/ela/grade-1/read-words-with-digraphs-and-trigraphs
+EN9|Complete the sentence with the correct short vowel word|/ela/grade-1/complete-the-sentence-with-the-correct-short-vowel-word
 ## Consonant digraphs and blends
-ZZN|Spell the digraph word: ch, sh, th
-R88|Complete the word to match the picture: -ss, -ll, -ff, -zz, -ck
-SZM|Read the digraph word
-RG8|Does the word start with a consonant blend?
-B9P|Complete the word with the right initial consonant blend
-8HN|Sort by initial consonant blend or digraph
-XKE|Does the word end with a consonant blend?
-5U7|Complete the word with the right final consonant blend
-KYT|Choose the picture that matches the word: ng, nk
-ZRL|Fill in the missing consonant blend
+ZZN|Spell the digraph word: ch, sh, th|/ela/grade-1/spell-the-digraph-word-ch-sh-th
+R88|Complete the word to match the picture: -ss, -ll, -ff, -zz, -ck|/ela/grade-1/complete-the-word-to-match-the-picture-ss-ll-ff-zz-ck
+SZM|Read the digraph word|/ela/grade-1/read-the-digraph-word
+RG8|Does the word start with a consonant blend?|/ela/grade-1/does-the-word-start-with-a-consonant-blend
+B9P|Complete the word with the right initial consonant blend|/ela/grade-1/complete-the-word-with-the-right-initial-consonant-blend
+8HN|Sort by initial consonant blend or digraph|/ela/grade-1/sort-by-initial-consonant-blend-or-digraph
+XKE|Does the word end with a consonant blend?|/ela/grade-1/does-the-word-end-with-a-consonant-blend
+5U7|Complete the word with the right final consonant blend|/ela/grade-1/complete-the-word-with-the-right-final-consonant-blend
+KYT|Choose the picture that matches the word: ng, nk|/ela/grade-1/choose-the-picture-that-matches-the-word-ng-nk
+ZRL|Fill in the missing consonant blend|/ela/grade-1/fill-in-the-missing-consonant-blend
 ## Short and long vowel sounds
-MNK|Which two words have the same vowel sound?
-QAW|Which word has a different vowel sound?
-WU7|Spell the soft g or soft c word
-CCJ|Complete the word with a three-letter consonant blend
-WBU|Complete the sentence with a three-letter consonant blend word
-KSF|Complete words with variant vowels
-2C5|Choose the r-control sentence that matches the picture
-LLR|Sort short and long vowel words
+MNK|Which two words have the same vowel sound?|/ela/grade-1/which-two-words-have-the-same-vowel-sound
+QAW|Which word has a different vowel sound?|/ela/grade-1/which-word-has-a-different-vowel-sound
+WU7|Spell the soft g or soft c word|/ela/grade-1/spell-the-soft-g-or-soft-c-word
+CCJ|Complete the word with a three-letter consonant blend|/ela/grade-1/complete-the-word-with-a-three-letter-consonant-blend
+WBU|Complete the sentence with a three-letter consonant blend word|/ela/grade-1/complete-the-sentence-with-a-three-letter-consonant-blend-word
+KSF|Complete words with variant vowels|/ela/grade-1/complete-words-with-variant-vowels
+2C5|Choose the r-control sentence that matches the picture|/ela/grade-1/choose-the-r-control-sentence-that-matches-the-picture
+LLR|Sort short and long vowel words|/ela/grade-1/sort-short-and-long-vowel-words
 ## Silent e
-C9A|Choose the silent e word that matches the picture
-F8K|Complete the silent e words
-5DB|Spell the silent e word
-DYH|Choose the silent e sentence that matches the picture
+C9A|Choose the silent e word that matches the picture|/ela/grade-1/choose-the-silent-e-word-that-matches-the-picture
+F8K|Complete the silent e words|/ela/grade-1/complete-the-silent-e-words
+5DB|Spell the silent e word|/ela/grade-1/spell-the-silent-e-word
+DYH|Choose the silent e sentence that matches the picture|/ela/grade-1/choose-the-silent-e-sentence-that-matches-the-picture
 ## Vowel teams
-5P7|Choose the picture that matches the vowel team word
-KDH|Complete the vowel team words
-BUQ|Complete the word with the right vowel team
-MU2|Choose the vowel team sentence that matches the picture
+5P7|Choose the picture that matches the vowel team word|/ela/grade-1/choose-the-picture-that-matches-the-vowel-team-word
+KDH|Complete the vowel team words|/ela/grade-1/complete-the-vowel-team-words
+BUQ|Complete the word with the right vowel team|/ela/grade-1/complete-the-word-with-the-right-vowel-team
+MU2|Choose the vowel team sentence that matches the picture|/ela/grade-1/choose-the-vowel-team-sentence-that-matches-the-picture
 ## Short and long vowel patterns
-EDY|Match the short a and long a words to pictures
-BS2|Match the short e and long e words to pictures
-FY9|Choose the short i or long i word that matches the picture
-UZW|Choose the short o or long o word that matches the picture
-8QD|Choose the short u or long u word that matches the picture
-DFM|Use spelling patterns to sort long and short vowel words
+EDY|Match the short a and long a words to pictures|/ela/grade-1/match-the-short-a-and-long-a-words-to-pictures
+BS2|Match the short e and long e words to pictures|/ela/grade-1/match-the-short-e-and-long-e-words-to-pictures
+FY9|Choose the short i or long i word that matches the picture|/ela/grade-1/choose-the-short-i-or-long-i-word-that-matches-the-picture
+UZW|Choose the short o or long o word that matches the picture|/ela/grade-1/choose-the-short-o-or-long-o-word-that-matches-the-picture
+8QD|Choose the short u or long u word that matches the picture|/ela/grade-1/choose-the-short-u-or-long-u-word-that-matches-the-picture
+DFM|Use spelling patterns to sort long and short vowel words|/ela/grade-1/use-spelling-patterns-to-sort-long-and-short-vowel-words
 ## R-controlled vowels
-GZU|Choose the r-control word that matches the picture
-WSL|Complete the word with the right r-controlled vowel: ar, er, ir, or, ur
+GZU|Choose the r-control word that matches the picture|/ela/grade-1/choose-the-r-control-word-that-matches-the-picture
+WSL|Complete the word with the right r-controlled vowel: ar, er, ir, or, ur|/ela/grade-1/complete-the-word-with-the-right-r-controlled-vowel-ar-er-ir-or-ur
 ## Diphthongs: oi, oy, ou, ow
-UJB|Choose the diphthong word that matches the picture
-NMA|Complete the word with the right diphthong: oi, oy, ou, ow
+UJB|Choose the diphthong word that matches the picture|/ela/grade-1/choose-the-diphthong-word-that-matches-the-picture
+NMA|Complete the word with the right diphthong: oi, oy, ou, ow|/ela/grade-1/complete-the-word-with-the-right-diphthong-oi-oy-ou-ow
 ## Two-syllable words
-STR|Segment two-syllable words
-DHD|Is the syllable open or closed?
-ATP|Put two syllables together to create a word: easier
-Q5Y|Put two syllables together to create a word: harder
-JGR|Complete the two-syllable words
-JH2|Complete the sentence with a two-syllable word
+STR|Segment two-syllable words|/ela/grade-1/segment-two-syllable-words
+DHD|Is the syllable open or closed?|/ela/grade-1/is-the-syllable-open-or-closed
+ATP|Put two syllables together to create a word: easier|/ela/grade-1/put-two-syllables-together-to-create-a-word-easier
+Q5Y|Put two syllables together to create a word: harder|/ela/grade-1/put-two-syllables-together-to-create-a-word-harder
+JGR|Complete the two-syllable words|/ela/grade-1/complete-the-two-syllable-words
+JH2|Complete the sentence with a two-syllable word|/ela/grade-1/complete-the-sentence-with-a-two-syllable-word
 ## High-frequency and irregular words
-5R7|Read sight words set 1: again, each, from, may, stop, than, when
-HFH|Read sight words set 2: after, best, gave, has, once, them, were
-SP7|Read sight words set 3: as, by, four, her, more, some, think, way
-FRQ|Read sight words: review sets 1, 2, 3
-P7J|Read sight words set 4: every, could, how, over, put, there, who
-PCD|Read sight words set 5: ask, five, just, long, read, then, want
-7AN|Read sight words set 6: any, give, his, new, open, sleep, wish
-FJG|Read sight words set 7: also, fly, know, live, old, soon, why
-A5U|Read sight words: review sets 4, 5, 6, 7
-2VW|Read sight words: review sets 1–7
-KMP|Complete the sentence with the correct sight word: sets 1, 2, 3
-SSB|Complete the sentence with the correct sight word: sets 4, 5, 6, 7
-8QQ|Complete the sentence with the correct sight word: review sets 1–7
-MKD|Spell the sight word
+5R7|Read sight words set 1: again, each, from, may, stop, than, when|/ela/grade-1/read-sight-words-set-1-again-each-from-may-stop-than-when
+HFH|Read sight words set 2: after, best, gave, has, once, them, were|/ela/grade-1/read-sight-words-set-2-after-best-gave-has-once-them-were
+SP7|Read sight words set 3: as, by, four, her, more, some, think, way|/ela/grade-1/read-sight-words-set-3-as-by-four-her-more-some-think-way
+FRQ|Read sight words: review sets 1, 2, 3|/ela/grade-1/read-sight-words-review-sets-1-2-3
+P7J|Read sight words set 4: every, could, how, over, put, there, who|/ela/grade-1/read-sight-words-set-4-every-could-how-over-put-there-who
+PCD|Read sight words set 5: ask, five, just, long, read, then, want|/ela/grade-1/read-sight-words-set-5-ask-five-just-long-read-then-want
+7AN|Read sight words set 6: any, give, his, new, open, sleep, wish|/ela/grade-1/read-sight-words-set-6-any-give-his-new-open-sleep-wish
+FJG|Read sight words set 7: also, fly, know, live, old, soon, why|/ela/grade-1/read-sight-words-set-7-also-fly-know-live-old-soon-why
+A5U|Read sight words: review sets 4, 5, 6, 7|/ela/grade-1/read-sight-words-review-sets-4-5-6-7
+2VW|Read sight words: review sets 1–7|/ela/grade-1/read-sight-words-review-sets-1-7
+KMP|Complete the sentence with the correct sight word: sets 1, 2, 3|/ela/grade-1/complete-the-sentence-with-the-correct-sight-word-sets-1-2-3
+SSB|Complete the sentence with the correct sight word: sets 4, 5, 6, 7|/ela/grade-1/complete-the-sentence-with-the-correct-sight-word-sets-4-5-6-7
+8QQ|Complete the sentence with the correct sight word: review sets 1–7|/ela/grade-1/complete-the-sentence-with-the-correct-sight-word-review-sets-1-7
+MKD|Spell the sight word|/ela/grade-1/spell-the-sight-word
 ## Decodable texts
-NT9|Read short a stories
-QLE|Read short e stories
-5KE|Read short i stories
-CLM|Read short o stories
-8XT|Read short u stories
-QPU|Read short vowel stories
-6AK|Read silent e stories
-7J6|Read vowel team stories: ee, ea
-XA8|Read vowel team stories: oa, ow
-N2L|Read vowel team stories: ai, ay
-8PF|Read vowel team stories
-WXY|Read r-controlled stories
+NT9|Read short a stories|/ela/grade-1/read-short-a-stories
+QLE|Read short e stories|/ela/grade-1/read-short-e-stories
+5KE|Read short i stories|/ela/grade-1/read-short-i-stories
+CLM|Read short o stories|/ela/grade-1/read-short-o-stories
+8XT|Read short u stories|/ela/grade-1/read-short-u-stories
+QPU|Read short vowel stories|/ela/grade-1/read-short-vowel-stories
+6AK|Read silent e stories|/ela/grade-1/read-silent-e-stories
+7J6|Read vowel team stories: ee, ea|/ela/grade-1/read-vowel-team-stories-ee-ea
+XA8|Read vowel team stories: oa, ow|/ela/grade-1/read-vowel-team-stories-oa-ow
+N2L|Read vowel team stories: ai, ay|/ela/grade-1/read-vowel-team-stories-ai-ay
+8PF|Read vowel team stories|/ela/grade-1/read-vowel-team-stories
+WXY|Read r-controlled stories|/ela/grade-1/read-r-controlled-stories
 ## Reality vs. fiction
-EZB|Which could happen in real life?
+EZB|Which could happen in real life?|/ela/grade-1/which-could-happen-in-real-life
 ## Main idea
-CGN|What is the picture about?
+CGN|What is the picture about?|/ela/grade-1/what-is-the-picture-about
 ## Inference and theme
-ZS9|Which feeling matches the picture?
-6XA|What will happen next?
-T6S|Make inferences from a text
-7QZ|What am I?
-GD6|Determine the topic and theme of a story
+ZS9|Which feeling matches the picture?|/ela/grade-1/which-feeling-matches-the-picture
+6XA|What will happen next?|/ela/grade-1/what-will-happen-next
+T6S|Make inferences from a text|/ela/grade-1/make-inferences-from-a-text
+7QZ|What am I?|/ela/grade-1/what-am-i
+GD6|Determine the topic and theme of a story|/ela/grade-1/determine-the-topic-and-theme-of-a-story
 ## Author's purpose
-2XC|Identify the purpose of a text
+2XC|Identify the purpose of a text|/ela/grade-1/identify-the-purpose-of-a-text
 ## Setting and character
-8LH|Choose the picture that matches the descriptive sentence
-RYS|Choose the picture that matches the setting or character
-8G5|Use actions and dialogue to understand characters
+8LH|Choose the picture that matches the descriptive sentence|/ela/grade-1/choose-the-picture-that-matches-the-descriptive-sentence
+RYS|Choose the picture that matches the setting or character|/ela/grade-1/choose-the-picture-that-matches-the-setting-or-character
+8G5|Use actions and dialogue to understand characters|/ela/grade-1/use-actions-and-dialogue-to-understand-characters
 ## Sequence
-J5D|Order images in a story
-VC8|Determine the order of events in informational texts
+J5D|Order images in a story|/ela/grade-1/order-images-in-a-story
+VC8|Determine the order of events in informational texts|/ela/grade-1/determine-the-order-of-events-in-informational-texts
 ## Plot
-UB8|Read along and identify the problem and solution in a story
-GQH|Read alone and identify plot elements
+UB8|Read along and identify the problem and solution in a story|/ela/grade-1/read-along-and-identify-the-problem-and-solution-in-a-story
+GQH|Read alone and identify plot elements|/ela/grade-1/read-alone-and-identify-plot-elements
 ## Point of view
-2P7|Who is the narrator?
+2P7|Who is the narrator?|/ela/grade-1/who-is-the-narrator
 ## Text features
-YCR|Use text features
-TNE|Choose the sentence that is spaced correctly
-G45|Find a word in a sentence
-FR2|Identify book parts and features
+YCR|Use text features|/ela/grade-1/use-text-features
+TNE|Choose the sentence that is spaced correctly|/ela/kindergarten/choose-the-sentence-that-is-spaced-correctly
+G45|Find a word in a sentence|/ela/kindergarten/find-a-word-in-a-sentence
+FR2|Identify book parts and features|/ela/kindergarten/identify-book-parts-and-features
 ## Read-along literary texts
-Z6B|Read along with fantasy
-Y2M|Read along with realistic fiction
+Z6B|Read along with fantasy|/ela/grade-1/read-along-with-fantasy
+Y2M|Read along with realistic fiction|/ela/grade-1/read-along-with-realistic-fiction
 ## Read-alone literary texts
-CBY|Read animal fantasy
-VQ2|Read realistic fiction
-46D|Read myths, legends, and fables
+CBY|Read animal fantasy|/ela/grade-1/read-animal-fantasy
+VQ2|Read realistic fiction|/ela/grade-1/read-realistic-fiction
+46D|Read myths, legends, and fables|/ela/grade-1/read-myths-legends-and-fables
 ## Read-along informational texts
-23A|Read along about science and nature
-ALJ|Read along about famous people
-6U7|Read along about food
+23A|Read along about science and nature|/ela/grade-1/read-along-about-science-and-nature
+ALJ|Read along about famous people|/ela/grade-1/read-along-about-famous-people
+6U7|Read along about food|/ela/grade-1/read-along-about-food
 ## Read-alone informational texts
-5NS|Read about animals
-2MH|Read about sports and hobbies
-ZHA|Read about famous places
+5NS|Read about animals|/ela/grade-1/read-about-animals
+2MH|Read about sports and hobbies|/ela/grade-1/read-about-sports-and-hobbies
+ZHA|Read about famous places|/ela/grade-1/read-about-famous-places
 ## Nouns and adjectives
-DWB|Complete the sentence with a noun to match the picture
-KDN|Compare pictures using adjectives
-5L4|Use number words
+DWB|Complete the sentence with a noun to match the picture|/ela/grade-1/complete-the-sentence-with-a-noun-to-match-the-picture
+KDN|Compare pictures using adjectives|/ela/grade-1/compare-pictures-using-adjectives
+5L4|Use number words|/ela/grade-1/use-number-words
 ## Categories
-R89|Sort words into categories
-9S3|Which word is not like the others?
+R89|Sort words into categories|/ela/grade-1/sort-words-into-categories
+9S3|Which word is not like the others?|/ela/grade-1/which-word-is-not-like-the-others
 ## Synonyms and antonyms
-8NP|Choose the synonyms
-9TV|Choose the antonyms
+8NP|Choose the synonyms|/ela/grade-1/choose-the-synonyms
+9TV|Choose the antonyms|/ela/grade-1/choose-the-antonyms
 ## Multiple-meaning words
-GB8|Multiple-meaning words with pictures
+GB8|Multiple-meaning words with pictures|/ela/grade-1/multiple-meaning-words-with-pictures
 ## Shades of meaning
-9Q8|Find the words with related meanings
-QWP|Describe the difference between related words
-ZLH|Order related words based on meaning
+9Q8|Find the words with related meanings|/ela/grade-1/find-the-words-with-related-meanings
+QWP|Describe the difference between related words|/ela/grade-1/describe-the-difference-between-related-words
+ZLH|Order related words based on meaning|/ela/grade-1/order-related-words-based-on-meaning
 ## Prefixes and suffixes
-MRW|Use words with prefixes and suffixes
-GQB|Understand words with prefixes and suffixes
+MRW|Use words with prefixes and suffixes|/ela/grade-1/use-words-with-prefixes-and-suffixes
+GQB|Understand words with prefixes and suffixes|/ela/grade-1/understand-words-with-prefixes-and-suffixes
 ## Context clues
-TGU|Use context to identify the meaning of a word
+TGU|Use context to identify the meaning of a word|/ela/grade-1/use-context-to-identify-the-meaning-of-a-word
 ## Sentences
-WPP|Identify statements
-GPT|Identify questions
-CX2|Identify exclamations
-8YH|Identify commands
-B6R|Choose the right end mark
-CXU|Statement, question, command, or exclamation?
-V9A|Use subordinating conjunctions
-8NR|Is it the naming or action part of the sentence?
-7EZ|Find the complete sentences
-6LS|Complete the sentence
-UDZ|Unscramble the words to make a complete sentence
+WPP|Identify statements|/ela/grade-1/identify-statements
+GPT|Identify questions|/ela/grade-1/identify-questions
+CX2|Identify exclamations|/ela/grade-1/identify-exclamations
+8YH|Identify commands|/ela/grade-1/identify-commands
+B6R|Choose the right end mark|/ela/grade-1/choose-the-right-end-mark
+CXU|Statement, question, command, or exclamation?|/ela/grade-1/statement-question-command-or-exclamation
+V9A|Use subordinating conjunctions|/ela/grade-1/use-subordinating-conjunctions
+8NR|Is it the naming or action part of the sentence?|/ela/grade-1/is-it-the-naming-or-action-part-of-the-sentence
+7EZ|Find the complete sentences|/ela/grade-1/find-the-complete-sentences
+6LS|Complete the sentence|/ela/grade-1/complete-the-sentence
+UDZ|Unscramble the words to make a complete sentence|/ela/grade-1/unscramble-the-words-to-make-a-complete-sentence
 ## Nouns
-CDZ|Select the nouns
-XF8|Sort common and proper nouns
-WGJ|Identify proper nouns
-J9P|Form regular plurals with -s and -es
-23N|Use singular and plural nouns
-B2G|Irregular plurals: select the word that matches the picture
-CB9|Complete the words with silent letters
-VQW|Complete the consonant-l-e words
-WNY|Select the possessive noun that matches the picture
-ZWW|Form the singular possessive
+CDZ|Select the nouns|/ela/grade-1/select-the-nouns
+XF8|Sort common and proper nouns|/ela/grade-1/sort-common-and-proper-nouns
+WGJ|Identify proper nouns|/ela/grade-1/identify-proper-nouns
+J9P|Form regular plurals with -s and -es|/ela/grade-1/form-regular-plurals-with-s-and-es
+23N|Use singular and plural nouns|/ela/grade-1/use-singular-and-plural-nouns
+B2G|Irregular plurals: select the word that matches the picture|/ela/grade-1/irregular-plurals-select-the-word-that-matches-the-picture
+CB9|Complete the words with silent letters|/ela/grade-1/complete-the-words-with-silent-letters
+VQW|Complete the consonant-l-e words|/ela/grade-1/complete-the-consonant-l-e-words
+WNY|Select the possessive noun that matches the picture|/ela/grade-1/select-the-possessive-noun-that-matches-the-picture
+ZWW|Form the singular possessive|/ela/grade-1/form-the-singular-possessive
 ## Pronouns
-M77|Choose between subject and object personal pronouns
-JPT|Choose the correct personal pronoun
-LVB|Complete the sentence with the correct personal pronoun
-8ZJ|Choose the correct possessive pronoun
-U53|Use the correct possessive pronoun
+M77|Choose between subject and object personal pronouns|/ela/grade-1/choose-between-subject-and-object-personal-pronouns
+JPT|Choose the correct personal pronoun|/ela/grade-1/choose-the-correct-personal-pronoun
+LVB|Complete the sentence with the correct personal pronoun|/ela/grade-1/complete-the-sentence-with-the-correct-personal-pronoun
+8ZJ|Choose the correct possessive pronoun|/ela/grade-1/choose-the-correct-possessive-pronoun
+U53|Use the correct possessive pronoun|/ela/grade-1/use-the-correct-possessive-pronoun
 ## Verbs
-HXJ|Use action verbs
+HXJ|Use action verbs|/ela/grade-1/use-action-verbs
 ## Subject-verb agreement
-FH8|One or more than one?
-8KU|Complete the sentence with the best verb
-4T9|Complete the sentence with the best subject
+FH8|One or more than one?|/ela/grade-1/one-or-more-than-one
+8KU|Complete the sentence with the best verb|/ela/grade-1/complete-the-sentence-with-the-best-verb
+4T9|Complete the sentence with the best subject|/ela/grade-1/complete-the-sentence-with-the-best-subject
 ## Verb tense
-DNN|Select the sentence that tells about the present
-CSN|Select the sentence that tells about the past
-DQK|Select the sentence that tells about the future
-A62|Place sentences on a timeline
-HA6|Form and use the regular past tense
-9CD|Identify the irregular past tense
-25V|Place sentences with irregular verbs on a timeline
-8GG|Complete the verb with the ending that you hear
-LNZ|Match the -ed and -ing sentences to the pictures
+DNN|Select the sentence that tells about the present|/ela/grade-1/select-the-sentence-that-tells-about-the-present
+CSN|Select the sentence that tells about the past|/ela/grade-1/select-the-sentence-that-tells-about-the-past
+DQK|Select the sentence that tells about the future|/ela/grade-1/select-the-sentence-that-tells-about-the-future
+A62|Place sentences on a timeline|/ela/grade-1/place-sentences-on-a-timeline
+HA6|Form and use the regular past tense|/ela/grade-1/form-and-use-the-regular-past-tense
+9CD|Identify the irregular past tense|/ela/grade-1/identify-the-irregular-past-tense
+25V|Place sentences with irregular verbs on a timeline|/ela/grade-1/place-sentences-with-irregular-verbs-on-a-timeline
+8GG|Complete the verb with the ending that you hear|/ela/grade-1/complete-the-verb-with-the-ending-that-you-hear
+LNZ|Match the -ed and -ing sentences to the pictures|/ela/grade-1/match-the-ed-and-ing-sentences-to-the-pictures
 ## Articles
-EA7|Use the correct article: a or an
+EA7|Use the correct article: a or an|/ela/grade-1/use-the-correct-article-a-or-an
 ## Adjectives
-6L8|Use sense words
-BEX|Does the adjective tell you what kind or how many?
-SMZ|Compare pictures using comparative and superlative adjectives
-VTR|Form compound words with pictures
+6L8|Use sense words|/ela/grade-1/use-sense-words
+BEX|Does the adjective tell you what kind or how many?|/ela/grade-1/does-the-adjective-tell-you-what-kind-or-how-many
+SMZ|Compare pictures using comparative and superlative adjectives|/ela/grade-1/compare-pictures-using-comparative-and-superlative-adjectives
+VTR|Form compound words with pictures|/ela/grade-1/form-compound-words-with-pictures
 ## Prepositions
-CEM|Select the best preposition to match the picture
-SXL|Select the best preposition to complete the sentence
+CEM|Select the best preposition to match the picture|/ela/grade-1/select-the-best-preposition-to-match-the-picture
+SXL|Select the best preposition to complete the sentence|/ela/grade-1/select-the-best-preposition-to-complete-the-sentence
 ## Linking words
-XMR|Use conjunctions
-K72|Identify time-order words
-8YT|Put the sentences in order
-KKU|Combine sentences: subjects
-YF5|Combine sentences: predicates
-NTL|Add descriptive details to sentences
+XMR|Use conjunctions|/ela/grade-1/use-conjunctions
+K72|Identify time-order words|/ela/grade-1/identify-time-order-words
+8YT|Put the sentences in order|/ela/grade-1/put-the-sentences-in-order
+KKU|Combine sentences: subjects|/ela/grade-1/combine-sentences-subjects
+YF5|Combine sentences: predicates|/ela/grade-1/combine-sentences-predicates
+NTL|Add descriptive details to sentences|/ela/grade-1/add-descriptive-details-to-sentences
 ## Capitalization
-C7P|Capitalize the names of people and pets
-9S6|Capitalize days and months
-YXJ|Capitalize sentences and the pronoun "I"
+C7P|Capitalize the names of people and pets|/ela/grade-1/capitalize-the-names-of-people-and-pets
+9S6|Capitalize days and months|/ela/grade-1/capitalize-days-and-months
+YXJ|Capitalize sentences and the pronoun "I"|/ela/grade-1/capitalize-sentences-and-the-pronoun-i
