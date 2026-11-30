@@ -7,12 +7,12 @@ Chase's daily homeschool plan as a Next.js app: a Today view, a Catch-up list an
 ## The plan
 
 - **1st grade, Arizona.** Follows the **Mesa Public Schools 2026-27 calendar**: 110 school days, Mon Nov 30, 2026 to Thu May 27, 2027. No school on Nov 25-27 (Thanksgiving), Dec 18 to Jan 1 (winter break), Jan 18 (MLK), Feb 15 (Presidents Day), Mar 8-12 (spring break), Mar 26 (spring holiday) and May 31 (Memorial Day).
-- **643 IXL lessons**, about 5.8 per school day (6-7 on Mon/Tue/Fri, 4-5 on Wed/Thu), all four subjects moving along together and finishing in the last week:
-  - 276 math: every skill in IXL's Arizona Grade 1 math plan,
-  - 220 language arts: every skill in IXL's Arizona Grade 1 ELA plan,
-  - 72 science: all of IXL's Grade 1 science (includes the 23 skills in the Arizona plan),
+- **481 IXL lessons** still to do, about 4.4 per school day (5 on Mon/Tue/Fri, 3-4 on Wed/Thu), all four subjects moving along together and finishing in the last week:
+  - 144 math: IXL's Arizona Grade 1 math plan (276 skills) minus the 132 Chase has finished,
+  - 199 language arts: IXL's Arizona Grade 1 ELA plan (220) minus 21 finished,
+  - 63 science: all of IXL's Grade 1 science (72, including the 23 in the Arizona plan) minus 9 finished,
   - 75 social studies: all of IXL's Grade 1 social studies (IXL has no Arizona plan for it).
-- Each subject runs in the order of IXL's Grade 1 page (for example math starts with counting, ELA with phonics), under that page's categories. Math skills Chase has already finished on IXL will be taken out once we have his scores (see below).
+- Each subject runs in the order of IXL's Grade 1 page (for example math starts with counting, ELA with phonics), under that page's categories. Skills Chase had already finished on IXL as of Nov 30, 2026 (SmartScore 100 or a medal) are left out; the list is in `handoff/data/completed.md`. Skills he has started stay in.
 - A **Reading & Writing** section written for a 1st grader, with a theme each month (Dec winter and holidays, Jan new year and winter weather, Feb friendship and kindness, Mar spring and growing things, Apr animals and our Earth, May summer and looking back at 1st grade):
   - every school day, 15 minutes of reading that changes by weekday (read aloud to a grown-up, listen and find 3 words, reread a favorite...), with a book idea for the month's theme,
   - a short weekly writing prompt (draw and write 2-3 sentences) on the last school day of each week, some tied to the calendar: winter break, Valentine's, Presidents Day, spring break, Earth Day, Mother's Day,
@@ -49,7 +49,13 @@ If the page shows "Can't reach the saved list right now" at the bottom, the data
 
 The skill lists are in `handoff/data/` (`math_raw.txt`, `ela_raw.txt`, `sci_raw.txt`, `ss_raw.txt`). They were made from IXL's pages by `handoff/scripts/ixl_extract.py` (Nov 30, 2026); its top comment says which pages to save.
 
-To leave out skills Chase has finished, list their codes, comma-separated, in `handoff/data/done_m.txt` (math), `done_e.txt` (ELA), `done_s.txt` (science) or `done_h.txt` (social studies, using the URL slug). Then regenerate:
+To update what Chase has finished: sign in to IXL as Chase, save these pages with File > Save Page As ("Webpage, HTML only"): the Arizona Grade 1 math and ELA skill plans, and the Grade 1 science and social studies pages. Then, from `handoff/scripts/`:
+
+```bash
+python3 -I ixl_done.py --math MATH.html --ela ELA.html --sci SCIENCE.html --ss SOCIAL.html
+```
+
+This rewrites `handoff/data/done_{m,e,s,h}.txt` and `completed.md`. Don't commit the saved pages: they hold account details. Then regenerate:
 
 ```bash
 cd handoff/scripts && python3 build2.py && cp ../data/schedule.json ../../lib/schedule.json
