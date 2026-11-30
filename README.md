@@ -4,11 +4,17 @@
 
 Chase's daily homeschool plan as a Next.js app: a Today view, a Catch-up list and a Week view, with paw-print check-offs that are saved online so every device shows the same thing. It's a copy of Sage's Lesson Den with a blue theme and a German Shepherd puppy as the mascot.
 
-## Status: the base is built, the lessons come next
+## The plan
 
-- **Done:** the app, the blue theme, the German Shepherd mascot and icons, saving and syncing (Chase's own Redis key and browser storage keys), and a starter plan.
-- **Starter plan:** 110 school days, Mon Nov 30, 2026 to Thu May 27, 2027, on the **Mesa Public Schools 2026-27 calendar (assumed to be the same as Sage's, still to be confirmed)**. Each day has only **Reading & Writing**: 30 minutes of reading, a weekly writing prompt on the last school day of each week, and a monthly book report on the last school day of Dec through May.
-- **To do:** add Chase's IXL subjects (grade, state, skill lists, skills already finished), choose his book, and confirm the calendar. Put the skill lists in `handoff/data/` (formats are in `handoff/scripts/build2.py`) and run the generator. Math, Language Arts, Science and Social Studies sections then show up on their own.
+- **1st grade, Arizona.** Follows the **Mesa Public Schools 2026-27 calendar**: 110 school days, Mon Nov 30, 2026 to Thu May 27, 2027. No school on Nov 25-27 (Thanksgiving), Dec 18 to Jan 1 (winter break), Jan 18 (MLK), Feb 15 (Presidents Day), Mar 8-12 (spring break), Mar 26 (spring holiday) and May 31 (Memorial Day).
+- **594 IXL lessons**, about 5.4 per school day (6-7 on Mon/Tue/Fri, 4-5 on Wed/Thu), all four subjects moving along together and finishing in the last week:
+  - 276 math: every skill in IXL's Arizona Grade 1 math plan,
+  - 220 language arts: every skill in IXL's Arizona Grade 1 ELA plan,
+  - 23 science: every skill in IXL's Arizona Grade 1 science plan,
+  - 75 social studies: all of IXL's Grade 1 social studies (IXL has no Arizona plan for it).
+- Each subject runs in the order of IXL's Grade 1 page (for example math starts with counting, ELA with phonics), under that page's categories. Skills Chase has already finished are not known yet, so none are left out (see below).
+- A **Reading & Writing** section each day: 30 minutes of reading, a weekly writing prompt on the last school day of each week, and a monthly book report on the last school day of Dec through May.
+- One user, no sign-in. Anyone with the web address can see and tick lessons, so keep the address to yourselves.
 
 ## Try it on your computer
 
@@ -38,8 +44,12 @@ If the page shows "Can't reach the saved list right now" at the bottom, the data
 
 ## Changing the plan
 
+The skill lists are in `handoff/data/` (`math_raw.txt`, `ela_raw.txt`, `sci_raw.txt`, `ss_raw.txt`). They were made from IXL's pages by `handoff/scripts/ixl_extract.py` (Nov 30, 2026); its top comment says which pages to save.
+
+To leave out skills Chase has finished, list their codes, comma-separated, in `handoff/data/done_m.txt` (math), `done_e.txt` (ELA), `done_s.txt` (science) or `done_h.txt` (social studies, using the URL slug). Then regenerate:
+
 ```bash
 cd handoff/scripts && python3 build2.py && cp ../data/schedule.json ../../lib/schedule.json
 ```
 
-If the calendar changes, update the days off in both `build2.py` and `offLabel()` in `lib/dates.ts`.
+Check-offs follow the lesson, not the date, so re-spreading the plan keeps every tick. If the calendar changes, update the days off in both `build2.py` and `offLabel()` in `lib/dates.ts`.

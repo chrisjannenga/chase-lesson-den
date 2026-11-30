@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from 'next';
 
 export const metadata: Metadata = {
   title: "Chase's Lesson Den",
-  description: "Chase's daily IXL lessons, check-offs, and weekly plan.",
+  description: "Chase's daily 1st grade IXL lessons, check-offs, and weekly plan.",
 };
 
 export const viewport: Viewport = {

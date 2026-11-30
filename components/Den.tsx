@@ -216,19 +216,19 @@ export default function Den() {
         <span>{syncNote(status)}</span>
         <span>
           Open IXL:{' '}
-          <a href="https://www.ixl.com/math" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.ixl.com/math/skill-plans/arizona-mathematics-standards-grade-1" target="_blank" rel="noopener noreferrer">
             Math
           </a>{' '}
           ·{' '}
-          <a href="https://www.ixl.com/ela" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.ixl.com/ela/skill-plans/arizona-english-language-arts-standards-grade-1" target="_blank" rel="noopener noreferrer">
             Language Arts
           </a>{' '}
           ·{' '}
-          <a href="https://www.ixl.com/science" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.ixl.com/science/skill-plans/arizona-science-standards-grade-1" target="_blank" rel="noopener noreferrer">
             Science
           </a>{' '}
           ·{' '}
-          <a href="https://www.ixl.com/social-studies" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.ixl.com/social-studies/grade-1" target="_blank" rel="noopener noreferrer">
             Social Studies
           </a>
         </span>

@@ -2,8 +2,8 @@
 
 Run from this folder:  python3 build2.py && cp ../data/schedule.json ../../lib/schedule.json
 
-STARTER VERSION. The IXL subjects are optional: a subject is planned only if its skill list
-exists in ../data/. Until then each school day holds just the Reading & Writing tasks.
+Chase: 1st grade, Arizona. The skill lists in ../data/ come from ixl_extract.py. Each IXL subject is
+optional: a subject is planned only if its skill list exists in ../data/.
 
 Skill list formats (same as Sage's Den, see docs/PROJECT_GUIDE.md section 9):
   math_raw.txt, ela_raw.txt, sci_raw.txt   "## Category" lines, then "CODE|Skill name" lines, in IXL order
@@ -42,7 +42,7 @@ for k, fn in SOURCES.items():
     streams[k] = [r for r in rows if r['code'] not in dn]
 print('lessons per subject', {k: len(v) for k, v in streams.items()}, 'total', sum(len(v) for v in streams.values()))
 
-# Calendar: ASSUMED Mesa Public Schools 2026-27 (same as Sage's Den). Confirm for Chase.
+# Calendar: Mesa Public Schools 2026-27 (same as Sage's Den), starting Nov 30, 2026.
 # Keep these days off in sync with offLabel() in lib/dates.ts.
 START, END = dt.date(2026, 11, 30), dt.date(2027, 5, 27)
 off = set()

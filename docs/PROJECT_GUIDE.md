@@ -10,13 +10,13 @@ This repo is a **copy of Sage's Lesson Den** (repo `chrisjannenga/sage-lesson-de
 | 100% message | Purr-fect! | Paw-some! |
 | Redis key | `sage-den:done` | `chase-den:done` |
 | localStorage keys | `sage-den-done-v2`, `sage-den-pending-v2` | `chase-den-done-v1`, `chase-den-pending-v1` |
-| IXL footer links | Arizona Grade 4 skill plans | General IXL subject pages (update once Chase's grade and state are set) |
-| Plan generator | `build2.py` reading Sage's skill lists and `schedule_old.py` | Rewritten `handoff/scripts/build2.py`: each IXL subject is optional and is read from `handoff/data/{math,ela,sci,ss}_raw.txt` plus optional `done_{m,e,s,h}.txt`. Category order is the order in the file. Same spreading rules and the same id formats |
-| Current plan | 480 IXL lessons + reading/writing, from Nov 23, 2026 | **Starter plan: Reading & Writing only**, 110 school days from Nov 30, 2026 to May 27, 2027 (139 tasks). Book: "your chapter book" (generic). Writing prompts made generic (no cats) |
-| Calendar | Mesa Public Schools 2026-27 | **Assumed** the same Mesa calendar. Confirm, and keep `build2.py` and `offLabel()` in sync |
-| `handoff/` | Chat handoff brief, reference artifact, Sage's IXL data | Only the generator; `handoff/reference/today-screenshot.png` is a screenshot of Chase's starter Today screen |
+| IXL footer links | Arizona Grade 4 skill plans | Arizona Grade 1 skill plans (math, ELA, science) and IXL Grade 1 social studies |
+| Plan generator | `build2.py` reading Sage's skill lists and `schedule_old.py` | Rewritten `handoff/scripts/build2.py`: each IXL subject is read from `handoff/data/{math,ela,sci,ss}_raw.txt` (optional) minus `done_{m,e,s,h}.txt` (optional). Category order is the order in the file. Same spreading rules and id formats. The lists come from `handoff/scripts/ixl_extract.py` |
+| Current plan | 480 IXL lessons + reading/writing, from Nov 23, 2026 | 1st grade, Arizona: **594 IXL lessons** (276 math, 220 ELA, 23 science, 75 social studies) + 139 reading/writing tasks, 110 school days from Nov 30, 2026 to May 27, 2027. About 5.4 lessons a day. No finished skills removed yet. Book: "your chapter book" (generic) |
+| Calendar | Mesa Public Schools 2026-27 | Same Mesa calendar (confirmed), starting Nov 30, 2026 |
+| `handoff/` | Chat handoff brief, reference artifact, Sage's IXL data | The generator, `ixl_extract.py`, Chase's skill lists in `handoff/data/`, and a screenshot of Today in `handoff/reference/` |
 
-**Next step (adding the lessons):** gather Chase's grade, state, subjects, IXL skill lists, finished skills and daily load (section 11, step 1), save the lists in `handoff/data/` in the formats given at the top of `build2.py`, run it, then update the footer IXL links and this table.
+**How the skill lists were made (Nov 30, 2026):** `ixl_extract.py` keeps exactly the skills in IXL's Arizona Grade 1 plan for math, ELA and science, but orders and groups them as on IXL's Grade 1 page for that subject, which runs in teaching order (the plan pages follow the standards, which would put word problems before counting). Plan skills missing from the Grade 1 page (9 math, 18 ELA, some of them kindergarten skills) are slotted in after the plan skill before them. Social studies is the whole Grade 1 page, with the URL slug as the code. To refresh, save the pages listed at the top of the script and run it from `handoff/scripts/`. To leave out finished skills, list their codes in `handoff/data/done_{m,e,s,h}.txt` and re-run `build2.py`.
 
 ---
 
