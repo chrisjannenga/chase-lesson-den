@@ -7,13 +7,16 @@ Chase's daily homeschool plan as a Next.js app: a Today view, a Catch-up list an
 ## The plan
 
 - **1st grade, Arizona.** Follows the **Mesa Public Schools 2026-27 calendar**: 110 school days, Mon Nov 30, 2026 to Thu May 27, 2027. No school on Nov 25-27 (Thanksgiving), Dec 18 to Jan 1 (winter break), Jan 18 (MLK), Feb 15 (Presidents Day), Mar 8-12 (spring break), Mar 26 (spring holiday) and May 31 (Memorial Day).
-- **594 IXL lessons**, about 5.4 per school day (6-7 on Mon/Tue/Fri, 4-5 on Wed/Thu), all four subjects moving along together and finishing in the last week:
+- **643 IXL lessons**, about 5.8 per school day (6-7 on Mon/Tue/Fri, 4-5 on Wed/Thu), all four subjects moving along together and finishing in the last week:
   - 276 math: every skill in IXL's Arizona Grade 1 math plan,
   - 220 language arts: every skill in IXL's Arizona Grade 1 ELA plan,
-  - 23 science: every skill in IXL's Arizona Grade 1 science plan,
+  - 72 science: all of IXL's Grade 1 science (includes the 23 skills in the Arizona plan),
   - 75 social studies: all of IXL's Grade 1 social studies (IXL has no Arizona plan for it).
-- Each subject runs in the order of IXL's Grade 1 page (for example math starts with counting, ELA with phonics), under that page's categories. Skills Chase has already finished are not known yet, so none are left out (see below).
-- A **Reading & Writing** section each day: 30 minutes of reading, a weekly writing prompt on the last school day of each week, and a monthly book report on the last school day of Dec through May.
+- Each subject runs in the order of IXL's Grade 1 page (for example math starts with counting, ELA with phonics), under that page's categories. Math skills Chase has already finished on IXL will be taken out once we have his scores (see below).
+- A **Reading & Writing** section written for a 1st grader, with a theme each month (Dec winter and holidays, Jan new year and winter weather, Feb friendship and kindness, Mar spring and growing things, Apr animals and our Earth, May summer and looking back at 1st grade):
+  - every school day, 15 minutes of reading that changes by weekday (read aloud to a grown-up, listen and find 3 words, reread a favorite...), with a book idea for the month's theme,
+  - a short weekly writing prompt (draw and write 2-3 sentences) on the last school day of each week, some tied to the calendar: winter break, Valentine's, Presidents Day, spring break, Earth Day, Mother's Day,
+  - a monthly book share on the last school day of Dec through May: draw the best part of a favorite book, write a sentence, tell a grown-up.
 - One user, no sign-in. Anyone with the web address can see and tick lessons, so keep the address to yourselves.
 
 ## Try it on your computer

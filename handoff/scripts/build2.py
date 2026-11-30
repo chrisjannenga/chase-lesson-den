@@ -75,30 +75,79 @@ for i, x in enumerate(sd, 1):
     days.append(day)
 assert all(idx[k] == len(streams[k]) for k in streams)
 
-# Reading & writing. Ids: read-YYYY-MM-DD, write-YYYY-MM-DD, report-YYYY-MM (never change these formats).
-READING = 'Read your chapter book for 30 minutes'
-PROMPTS = [
-    "Retell what happened in the chapters you read, in your own words.",
-    "Pick a character. What do they want, and what is getting in their way?",
-    "Predict what will happen next, and give two clues from the book that support it.",
-    "Describe your favorite scene so well that someone who has not read it can picture it.",
-    "Find a new or tricky word. Write what it means and use it in a sentence.",
-    "Compare two characters: how are they alike and how are they different?",
-    "Write about a choice a character made. Would you have done the same? Why?",
-    "Describe the setting. What does the place in the story look, sound and feel like?",
-]
+# Reading & writing, written for a 1st grader (a grown-up reads along or helps write).
+# Ids: read-YYYY-MM-DD, write-YYYY-MM-DD, report-YYYY-MM (never change these formats).
+# Each month has a theme: it picks the book idea on the daily reading and the weekly writing prompts.
+# A month uses its prompts in order, one per week, on the last school day of that week.
+MONTHS = {
+    '2026-11': ('fall and being thankful', []),
+    '2026-12': ('winter and holidays', [
+        "What is your favorite thing about winter? Draw it and write 2 sentences about it.",
+        "Tell about a holiday or family tradition. Who is there, and what do you do?",
+        "Write a thank-you note to someone who helps you.",
+        "If you could give anyone a gift, who would get it and what would it be? Why?",
+        "Draw a snowman and write 3 words that describe it.",
+    ]),
+    '2027-01': ('the new year and winter weather', [
+        "Write about winter break. What was the best part?",
+        "Something new I want to learn this year is... Finish the sentence and write why.",
+        "What is the weather like today? Draw it and write what you should wear.",
+        "Write about a time you kept trying until you could do something.",
+        "If you could make a new rule for your house, what would it be? Why?",
+    ]),
+    '2027-02': ('friendship and kindness', [
+        "Write about a friend. What do you like to do together?",
+        "Make a card for someone you love. Write why they are special.",
+        "If you were the president for a day, what would you do?",
+        "Write 3 kind things you can do for someone this week.",
+        "Write about a time someone was kind to you. How did it feel?",
+    ]),
+    '2027-03': ('spring and growing things', [
+        "What do you see outside in spring? Draw it and write 2 sentences about it.",
+        "What did you do over spring break? Write about the best day.",
+        "Write how to plant a seed. Use first, next, then and last.",
+        "If you were a bug in a garden, what would you see?",
+        "What is your favorite fruit or vegetable? Write why you like it.",
+    ]),
+    '2027-04': ('animals and our Earth', [
+        "What is your favorite animal? Write 3 facts about it.",
+        "If you had a puppy, what would you name it? What would you do together?",
+        "Write about how an animal takes care of its babies.",
+        "Earth Day: write 2 ways you can help take care of the Earth.",
+        "Pretend you are an animal. Write about your day.",
+    ]),
+    '2027-05': ('summer and looking back at 1st grade', [
+        "Make a card for Mom or another special grown-up. Write why you love them.",
+        "What was your favorite thing you learned in 1st grade? Write about it.",
+        "What do you want to do this summer? Draw it and write about it.",
+        "What are you excited about for 2nd grade? Write 2 sentences.",
+        "Write a thank-you note to someone who helped you learn this year.",
+    ]),
+}
+# Daily reading changes with the weekday so it doesn't feel the same every day.
+READING = {
+    0: "Read a book out loud to a grown-up for 15 minutes",
+    1: "Read for 15 minutes, then tell a grown-up who was in the story",
+    2: "Listen to a grown-up read for 15 minutes, then find 3 words you can read by yourself",
+    3: "Reread a favorite book for 15 minutes in your best reading voice",
+    4: "Read for 15 minutes, then tell a grown-up your favorite part",
+}
 bym = collections.defaultdict(list)
 for x in sd: bym[x.strftime('%Y-%m')].append(x)
-lastofmonth = {v[-1] for k, v in bym.items() if k != '2026-11'}  # no report for the partial first month
+lastofmonth = {v[-1] for k, v in bym.items() if k != '2026-11'}  # no book share for the 1-day first month
 byweek = collections.defaultdict(list)
 for x in sd: byweek[x - dt.timedelta(x.weekday())].append(x)
-lastofweek = {v[-1]: i for i, (k, v) in enumerate(sorted(byweek.items()))}
+lastofweek = {v[-1] for v in byweek.values()}
+weekinmonth = collections.Counter()
 for day in days:
-    x = dt.date.fromisoformat(day['d']); t = [['read-' + day['d'], READING, 'Daily reading']]
+    x = dt.date.fromisoformat(day['d']); ym = x.strftime('%Y-%m'); theme, prompts = MONTHS[ym]
+    t = [['read-' + day['d'], READING[x.weekday()] + '. Book idea this month: ' + theme + '.', 'Daily reading']]
     if x in lastofweek:
-        t.append(['write-' + day['d'], 'Weekly writing: write and submit something for your book report. ' + PROMPTS[lastofweek[x] % len(PROMPTS)], 'Weekly writing'])
+        assert weekinmonth[ym] < len(prompts), 'add more writing prompts for ' + ym
+        t.append(['write-' + day['d'], 'Weekly writing: ' + prompts[weekinmonth[ym]], 'Weekly writing'])
+        weekinmonth[ym] += 1
     if x in lastofmonth:
-        t.append(['report-' + x.strftime('%Y-%m'), 'Submit your ' + x.strftime('%B') + ' book report', 'Monthly book report'])
+        t.append(['report-' + ym, x.strftime('%B') + ' book share: pick your favorite book from this month. Draw the best part, write one sentence about it, and tell a grown-up what happened.', 'Monthly book share'])
     day['r'] = t
 
 json.dump(days, open(DATA + 'schedule.json', 'w'), separators=(',', ':'))
@@ -106,4 +155,4 @@ c = collections.Counter()
 for day in days: c[(day['w'], sum(len(day[k]) for k in streams))] += 1
 print(len(days), 'school days', days[0]['d'], 'to', days[-1]['d'], sorted(c.items()))
 print(sum(len(d['r']) for d in days), 'reading/writing tasks;', len(lastofmonth), 'monthly', len(lastofweek), 'weekly')
-print('reports on', sorted(x.isoformat() for x in lastofmonth))
+print('book shares on', sorted(x.isoformat() for x in lastofmonth)); print('writing per month', dict(weekinmonth))

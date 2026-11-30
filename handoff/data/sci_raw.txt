@@ -1,25 +1,62 @@
+## Shapes and colors
+FRJ|Classify objects by two-dimensional shape
+4V2|Sort objects by two-dimensional shape
+X2M|Classify objects by three-dimensional shape
+H85|Sort objects by three-dimensional shape
+LDQ|Classify objects by color
+KYX|Sort objects by color
+## Materials
+YKA|Classify objects by texture
+DYP|Sort objects by texture
+NQV|Classify objects by material
+W8A|Sort objects by material
+TJK|Classify objects by shape, color, material, and texture
+R84|Describe objects
+N8X|Choose materials to build a mop
+## Comparing
+F9A|Long and short
+PJW|Light and heavy
+2U2|Hot and cold
+RRN|Fast and slow
+## States of matter
+FB2|Classify solids and liquids
+AKP|Identify solids and liquids
+## Heating and cooling
+PVT|Changes caused by heating and cooling
 ## Light and sound
+XJM|More light or less light
 MUQ|Investigate shadows
 2WY|Which lets light go through?
+MHF|How do we use light and sound to communicate?
 ## Force and motion
 8PC|Push and pull
 6UX|Investigate pushes and pulls
+6WG|The way things move
+A2J|What objects can a magnet pull?
+RXA|How do magnets push and pull each other?
 ## Animals
 QLY|What do animals need to survive?
+GJP|How do animals use their body parts?
 3Q2|Match animals to their parents
 Y2P|Behaviors that help baby animals survive
 UHL|Where do dromedary camels and polar bears live?
 PKA|Where do giraffes and beavers live?
 SFP|Where do whale sharks and tree frogs live?
+KVJ|The five senses
+BS8|Read animal life cycle diagrams
 ## Plants
 R2D|What do plants need to survive?
+M8P|Identify plant parts
+WFZ|Identify what plant parts do
 FXN|Match plants to their parents
 ED7|Identify types of plants
 FT7|Where do water lilies and saguaros live?
 ZUP|Where do bearberries and powdery strap air plants live?
 ZML|Where do turtle grass and giant sequoias live?
 ## Living things
+CWV|Identify living and nonliving things
 NDK|Identify plants and animals
+V8M|Compare plants and animals
 2BP|Compare young living things to their parents
 ## Ecosystems
 AL2|How do living things change their environments to meet their needs?
@@ -27,5 +64,25 @@ FKA|How do gray squirrels change the forest to meet their needs?
 FKH|Food chains
 ## Earth's resources
 YGW|Earth materials: water, rocks, and soil
+P7N|Bodies of water
+TC2|Classify rocks and minerals
+EQT|Types of soils
+LFQ|Natural resources
+## Human impacts
+7XX|Reduce, reuse, recycle
+## Weather
+JEF|Describe the weather
+CTU|Investigate sunlight and shade
+2Z8|Types of precipitation
+T5B|Weather patterns
+QBW|Severe weather: blizzards
+DZR|Severe weather: tornadoes
+RZQ|Severe weather: hurricanes
+## Astronomy
+8WZ|The daytime sky
+LTS|The night sky
+CLR|Seasonal daylight patterns
 ## Engineering practices
 BY6|Design a race car track
+AXU|Design a sunshade
+6LR|Design knee pads

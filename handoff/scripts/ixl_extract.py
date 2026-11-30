@@ -12,11 +12,11 @@ Expected files in PAGES (curl -L -A "Mozilla/5.0" https://www.ixl.com/<path> -o 
   sci_grade.html     science/grade-1
   ss_grade.html      social-studies/grade-1     (IXL has no Arizona social studies plan)
 
-What it keeps: the skills in the Arizona Grade 1 plan (the state standards), in the order and under
+Math and ELA: the skills in the Arizona Grade 1 plan (the state standards), in the order and under
 the lettered categories of IXL's Grade 1 page, which runs in teaching order (counting before word
 problems, and so on). Plan skills that are not on the Grade 1 page are slotted in after the
-skill that comes before them in the plan, and reported. Social studies takes the whole Grade 1 page and
-uses the URL slug as the code, like Sage's Den.
+skill that comes before them in the plan, and reported. Science takes every skill on the Grade 1 science page.
+Social studies takes the whole Grade 1 page and uses the URL slug as the code, like Sage's Den.
 """
 import html, json, os, re, sys
 
@@ -63,7 +63,7 @@ def write(fn, rows):
             f.write(code + '|' + name + '\n')
 
 
-for key, label in [('math', 'math'), ('ela', 'ela'), ('sci', 'science')]:
+for key, label in [('math', 'math'), ('ela', 'ela')]:
     plan = plan_skills(key + '_plan.html')
     grade = grade_skills(key + '_grade.html')
     rows, seen = [], set()
@@ -84,6 +84,16 @@ for key, label in [('math', 'math'), ('ela', 'ela'), ('sci', 'science')]:
         if r[0] not in cats: cats.append(r[0])
     print(f'{label}: plan {len(plan)} skills, grade page {len(grade)}, kept {len(rows)} in {len(cats)} categories;',
           f'{len(extra)} plan skills not on the grade page:', [v[1] for _, v in extra][:8])
+
+# Science: every skill on IXL's Grade 1 science page (more than the 23 in the Arizona plan).
+rows, seen = [], set()
+for cat, code, slug, name in grade_skills('sci_grade.html'):
+    if code and code not in seen:
+        rows.append((cat, code, name)); seen.add(code)
+missing = set(plan_skills('sci_plan.html')) - seen
+write('sci_raw.txt', rows)
+print(f'science: {len(rows)} skills in {len({r[0] for r in rows})} categories (all of Grade 1);',
+      f'Arizona plan skills not on the page: {sorted(missing)}')
 
 ss = grade_skills('ss_grade.html')
 seen = set(); rows = []
